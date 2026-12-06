@@ -4,7 +4,19 @@ Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entr
 
 ## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,811,776 bytes · SHA-256 `43ac964c0a4018cd8ea7e7f350309657a1112b31b7867356ff94b6cb1fb2ba98`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,795,441 bytes · SHA-256 `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845`
+
+### Digital maintenance audit
+
+- accessibility: restore three missing link structure entries and parent-tree mappings on p. 111
+- accessibility: tag the new revision note and retained-photo heading and paragraph; restore reference reading order and portrait bounds
+- navigation: correct three stale accessible contents labels; add explicit decimal page labels
+- layout: align shortened-page trim and bleed boxes with visible crop boundaries; preserve the original media coordinate system
+- metadata: add revision label and scoped rights statement to XMP
+- verification: compare all 117 rendered pages and extracted text against the previous release; verify identical visible content, image streams, font streams, link geometry, destinations and bookmarks
+- verification: check marked-content IDs, parent-tree entries, annotation structure, 1,221 numbered link labels, 703 distinct HTTPS URI strings, and absence of automatic actions, embedded files and forms
+- sources: confirm selected Roman edition metadata against publisher and distributor records; preserve historical observations and disclose remaining online verification limits
+- repo: update release hash and size; include a SHA256SUMS manifest covering all four distributed files
 
 ### Content and layout
 

@@ -2,20 +2,20 @@
 
 Two illustrated reading guides and two collector's catalogs, compiled and edited by Ryan Musante. The volume contains 323 part entries, including repeated works in different parts or editions, with 296 title-index headings.
 
-[Open the final PDF](Reading_and_Collecting_Horror_and_Rome_Final.pdf) · Revision 13 · 6 December 2026 · 117 pages · 24.81 MB (23.66 MiB)
+[Open the final PDF](Reading_and_Collecting_Horror_and_Rome_Final.pdf) · Revision 13 · 6 December 2026 · 117 pages · 24.80 MB (23.65 MiB)
 
 ## Release details
 
 | Field | Value |
 | --- | --- |
-| Edition | Revision 13, final digital edition |
+| Edition | Revision 13, final digital edition (maintenance update) |
 | First compiled | November 2026 |
 | Revised | 2026-12-06 |
 | Author | Ryan Musante (compiler and editor) |
 | Language | English (en-US) |
 | Format | PDF 1.7, tagged; variable page heights for digital reading |
-| File size | 24,811,776 bytes |
-| SHA-256 | `43ac964c0a4018cd8ea7e7f350309657a1112b31b7867356ff94b6cb1fb2ba98` |
+| File size | 24,795,441 bytes |
+| SHA-256 | `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845` |
 | License | [CC BY 4.0](LICENSE) for original author-controlled material; third-party rights excluded |
 
 ## Contents
@@ -37,6 +37,14 @@ Two illustrated reading guides and two collector's catalogs, compiled and edited
 The original 119-page edition was reduced without downsampling or re-encoding its retained images. Thirty contextual photographs and their repeated thumbnails were removed (60 placements). The retained comic covers and Caesar portrait are unchanged. Empty frames were removed and affected layouts shortened. The former three-page photograph-and-sources appendix was consolidated into one page; obsolete photo-specific credits, captions and links were removed, while useful historical context and bibliographic source notes were retained or rewritten. The Caesar portrait attribution remains on p. 111. The index pages, contents, cover revision date and edition notes were updated.
 
 The four parts and all 323 catalog/reading entries retain their original page ranges. This is the only distributed PDF; there is no separate print edition. The 117-page PDF retains its original width, with variable page heights.
+
+## Maintenance audit — 2026-12-06
+
+The editorial revision stays at 13 because the maintenance update does not change visible page content. It restores three missing annotation structure entries on p. 111, tags the revision note and retained-photo heading/paragraph as real content, restores source-before-portrait reading order, corrects the moved portrait's structure bounding box, and updates three stale accessible contents labels on p. 2. Digital trim and bleed boundaries are aligned with the visible crop on all 30 shortened pages; the original MediaBox is retained to avoid changing coordinate systems. Explicit numerical page labels and a scoped rights notice in XMP metadata were added.
+
+All 117 pages were rendered at 72 dpi in MuPDF and compared pixel-for-pixel against the preceding Revision 13 release; every page matched. All extracted page text, link rectangles, targets, and bookmark destinations also match. The maintenance changes do not remove or recompress any displayed content. All 324 distinct displayed images (377 placements) retain the original encoded image bytes and pixel dimensions; the 1×1 dummy image resource left by earlier deletion work is not painted anywhere. All 13 detected embedded font-program streams match the original.
+
+The structure audit found no unmatched or duplicate marked-content IDs, missing marked-content parent entries, or unrepresented link annotations in the repaired file. All 1,221 internal annotations whose accessible label specifies a page number match the target page; all 3,336 annotation rectangles and 114 bookmarks remain in bounds. The 703 distinct external URI strings are syntactically valid HTTPS URLs. No JavaScript, file attachments, automatic document/page actions, encryption or interactive forms were detected. This is a structural audit, not formal PDF/UA certification or a live test of every external site.
 
 ## Scope and interpretation
 
@@ -71,12 +79,12 @@ Selected bibliographic and historical claims were checked against currently retr
 | Gyo edition, p. 8 | [VIZ](https://shop.viz.com/products/gyo-2-in-1-deluxe-edition) | ISBN 9781421579153 supported |
 | The Walking Dead Vol. 1, p. 10 | [Image Comics](https://imagecomics.com/comics/releases/the-walking-dead-vol-1-days-gone-bye-tp) | ISBN 9781582406725 and collected issues 1–6 supported |
 | 30 Days of Night Deluxe Book One, p. 13 | [Publisher distribution record](https://www.penguinrandomhouse.com/books/731198/30-days-of-night-deluxe-edition-book-one-by-steve-niles-ben-templesmith/9798887240473/) | ISBN 9798887240473 and IDW imprint supported |
-| Conquest | [Independent Publishers Group](https://www.ipgbook.com/conquest-products-9781775101543.php) | Title and historical adaptation premise supported |
+| Conquest | [Independent Publishers Group](https://www.ipgbook.com/conquest-products-9781775101543.php) | Title, 136 pages, cloth binding, ISBN 9781775101543 and historical adaptation premise supported |
 | Dead Romans | [Image Comics](https://imagecomics.com/comics/releases/dead-romans-hc-2) | Hardcover collection of issues 1–6 supported |
-| Caesar's Spy | [Publisher distribution record](https://www.penguinrandomhouse.com/books/801278/caesars-spy-by-written-by-jean-pierre-pecau/) | Title and hardcover format supported |
+| Caesar's Spy | [Publisher distribution record](https://www.penguinrandomhouse.com/books/801278/caesars-spy-by-written-by-jean-pierre-pecau/) | Titan Comics hardcover, 192 pages, ISBN 9781787746978 supported |
 | Caesar's elephant denarius, p. 81 | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/330161) | Date 49–48 BCE and religious implements supported |
 | Baths of Caracalla, p. 96 | [Turismo Roma](https://www.turismoroma.it/en/node/1108) | Construction chronology and frigidarium supported |
-| Heros the Spartan | [Book Palace](https://bookpalace.com/comic-strip-books/info_hts) | Limited-edition collection supported |
+| Heros the Spartan | [Book Palace](https://bookpalace.com/comic-strip-books/info_hts) | Publisher documents the 600-copy limited edition |
 
 The publisher and museum checks establish the specific facts listed above only. Live link response status and edition-by-edition source accuracy for the entire catalog have not been exhaustively checked. Original source observations are preserved with their dates rather than silently replaced with current values.
 
@@ -84,7 +92,7 @@ The publisher and museum checks establish the specific facts listed above only. 
 
 Original text, tables, original figures and layout © 2026 Ryan Musante, licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The full license text is included in [LICENSE](LICENSE).
 
-Third-party comic covers, publisher or seller images, trademarks and fonts are excluded from this grant and retain their respective rights or licenses. The Caesar portrait is credited on p. 111 to the J. Paul Getty Museum, object 75.AA.46, with its CC0 rights statement. Removed contextual photographs are no longer reproduced or individually credited in the current edition. Historical credit records remain in prior revisions only. Embedded font subsets remain governed by their own licenses. Names and marks identify the works and organizations discussed; no endorsement is implied.
+Third-party comic covers, publisher or seller images, trademarks and fonts are excluded from this grant and retain their respective rights or licenses. The Caesar portrait is credited on p. 111 to the J. Paul Getty Museum, object 75.AA.46, with its CC0 rights statement. Removed contextual photographs are no longer reproduced or individually credited in the current edition. Historical credit records remain in prior revisions only. Embedded font subsets remain governed by their own licenses; see the [Noto project licensing information](https://github.com/notofonts/noto-docs/blob/main/docs/website/use.md). Names and marks identify the works and organizations discussed; no endorsement is implied.
 
 Suggested attribution: “Reading & Collecting: Horror and Rome in Comics,” © 2026 Ryan Musante, CC BY 4.0, Revision 13. Link to the source and indicate modifications.
 
@@ -96,6 +104,14 @@ Extract the archive and run:
 sha256sum Reading_and_Collecting_Horror_and_Rome_Final.pdf
 ```
 
-Expected SHA-256: `43ac964c0a4018cd8ea7e7f350309657a1112b31b7867356ff94b6cb1fb2ba98`.
+Expected SHA-256: `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845`.
+
+To verify all distributed files after extracting the ZIP:
+
+```fish
+sha256sum --check SHA256SUMS
+```
+
+All four listed files should report `OK`. `SHA256SUMS` records the package contents, excluding itself.
 
 See [CHANGELOG.md](CHANGELOG.md) for revision history.
