@@ -1,6 +1,24 @@
 # Changelog
 
-Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood. Revision labels and dates are those printed in the PDF, except the `repo:` date, which is the packaging date; entry numbers are those in effect at each revision (p. 110).
+Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood. Revision labels and dates are those printed in the PDF, except the final digital release and `repo:` dates, which are packaging dates; entry numbers are those in effect at each revision (p. 110).
+
+## Revision 12 — final digital release — 2026-12-06
+
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 119 pages · 24,880,693 bytes · SHA-256 `d34fdb5fc5319e7d37268fc23cdc22d302d776de204087d9df6fd920acdd55b6`
+
+The printed editorial revision remains Revision 12 (2026-12-03); this is a distribution and layout update, not a new editorial revision.
+
+- pdf: reduce file size from 28,157,077 to 24,880,693 bytes without re-encoding retained image streams or downsampling images
+- photos: remove 30 contextual photographs and their repeated thumbnails (60 placements); retain comic covers and the Caesar portrait
+- credits: retain photograph captions, attribution and source links
+- layout: remove empty image frames and reorganize 32 affected pages
+- layout: shorten 30 pages and reposition footers without changing page numbering
+- text: retain the original searchable text, font sizes and embedded font resources
+- navigation: adjust affected internal destinations and preserve all 115 bookmarks and 3,492 links
+- accessibility: remove obsolete image tags; retain the existing PDF/UA-1 declaration pending fresh conformance testing
+- verification: compare retained image streams, image dimensions, text and navigation against the original revision; leave live external link availability untested
+- repo: update README and license scope notice; retain the unmodified CC BY 4.0 legal text
+- repo: distribute one final digital PDF with README, CHANGELOG and LICENSE in a single ZIP; omit alternate print editions
 
 ## Revision 12 — 2026-12-03
 
