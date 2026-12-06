@@ -2,6 +2,60 @@
 
 Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Revision dates follow the edition notes; release maintenance is grouped under its editorial revision. Entry numbers are those in effect at each revision. The edition notes on p. 110 describe the compilation; this file retains the detailed revision history.
 
+## Revision 14 — 2026-12-06
+
+[Open the revised PDF](Reading_and_Collecting_Horror_and_Rome_Rev14.pdf) · 119 pages · 23,558,729 bytes.
+
+### Reading and collecting
+
+| Pages | What changed |
+| --- | --- |
+| 2–3, 22, 46, 77, 103, 109 | The contents and part guides lead to the new reference pages. All twelve paired covers now open the relevant notes, including the individual notes that share a page. |
+| 7–9 | The opening discussions of *Rover Red Charlie*, *Gyo* and *Wolf Moon* now flow across the space left by removed photographs. |
+| 11, 13–14, 19–21 | Six captions that described removed photographs now offer a specific question to take into the next two readings. |
+| 13, 32, 115–116 | Lovecraft’s original prose and Gou Tanabe’s adaptation and artwork have distinct credits. H. P. Lovecraft now has an alphabetical entry for both pages. The index introduction identifies its coverage of Parts I and III. |
+| 24 | The median of 4.04 out of 5 across 163 cards, the three cards with fewer than 100 ratings and the 44 with at least 10,000 ratings each have their own label. The saved observation dates and the role of sample size are explicit. |
+| 26–43 | Thirteen title-link annotations across nine catalog entries now open edition records. The separate score links still open Goodreads. These changes cover *Another*, *The Beauty*, *Cat Eyed Boy*, *Clean Room*, *Dangerous Habits*, *Panorama of Hell*, *Providence*, *Witch Doctor* and *B.P.R.D.: Plague of Frogs*. |
+| 45, 48, 53 | *Blackgas* distinguishes its hardcover solicitation from a dealer ask and identifies the sequel’s artists. *The Disciples* locates the search on Ganymede and links the shop-exclusive hardcover. *Strange Kiss* links to the matching hardcover record. |
+| 60–61 | *Something Is Killing the Children* distinguishes the 2021 slipcase from the 2022 foil variant. *The Underwater Welder* cites the 2016 signed-edition debut and identifies the unfilled limitation number on the dealer’s copy. |
+| 78, 96, 105, 107 | The reading order identifies Druillet’s science-fiction treatment of Carthage. The *Thermae Romae* note distinguishes its Hadrianic setting from the later Baths of Caracalla. The Asterix entries identify the representative paperback covers. The *Salammbô* description uses the U.S. distributor’s dimensions. |
+| 110–111 | The compilation note reconciles the original horror selection with the 173 distinct titles in this edition. The image notes identify the *Blackgas* front cover and include Getty’s requested digital-image credit. |
+| 118 · Rome by date | Alesia, Teutoburg Forest, Pompeii and Constantinople each have a historical source and two linked readings. A separate group points to founding legend, a Spartan companion and alternate history. |
+| 119 · A hardcover in hand | Two worked comparisons show how fees, condition, signatures and an incomplete limitation number change the meaning of a price. Six writing lines let readers document a particular copy. |
+
+Pages 118–119 follow the original 117 pages so existing citations still point to the same readings and editions.
+
+### Source records for selected corrections
+
+- **Adaptation credits.** The English edition records identify Tanabe’s manga adaptations of Lovecraft. [The Shadow Over Innsmouth](https://www.penguinrandomhouseretail.com/book/?isbn=9781506736037) · [The Call of Cthulhu](https://prhcomics.com/book/?isbn=9781506741406).
+- **Blackgas.** The original solicitation sets out the formats and hardcover limitation. The issue-level credits identify the sequel artists. [Comic Cavalcade](https://www.comcav.net/collections/best-sellers/products/warren-ellis-blackgas-tpb) · [Grand Comics Database](https://www.comics.org/series/25339/overview/).
+- **The Disciples and Strange Kiss.** The publisher describes the Ganymede settlement and identifies its 2016 Local Comic Shop Day hardcover. The dealer’s series record identifies the *Strange Kiss* hardcover. [Black Mask Studios](https://blackmaskstudios.com/the-disciples/) · [Local Comic Shop Day binding](https://blackmaskstore.com/collections/limited-editions/products/copy-of-lcsd-2016-the-disciples-hardcover) · [Strange Kiss hardcover](https://www.mycomicshop.com/search?TID=15756961).
+- **Collector comparisons.** Distributor, debut and dealer records support the slipcase identifiers, signed variant and copy-specific fees and condition in the worksheet. [2022 slipcase](https://prhcomics.com/book/?isbn=9781684158706) · [2016 show announcement](https://sdccblog.com/2016/07/idw-unveils-san-diego-comic-con-exclusives-debuts/) · [Stuart Ng copy](https://stuartngbooks.com/products/the-underwater-welder-limited-signed-and-numbered-edition) · [30 Days of Night trilogy](https://www.mycomicshop.com/search?IID=13438211).
+- **Rome by date.** Each row links a museum record, heritage listing or historical account to the corresponding comics. [Alesia](https://musee-archeologienationale.fr/en/node/1592) · [Teutoburg Forest](https://www.kalkriese-varusschlacht.de/en/museum-park/exhibitions/the-varus-battle-exhibition.html) · [Pompeii](https://whc.unesco.org/en/list/829/) · [Constantinople](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/15B%2A.html).
+- **Roman editions and images.** The English-language distributor supplies the *Salammbô* dimensions. The museum supplies the portrait’s catalog record and credit guidance. [Salammbô](https://www.penguinrandomhouse.com/books/598820/salammbo-by-written-and-created-by-philippe-druillet/) · [Getty portrait](https://www.getty.edu/art/collection/object/103T1E) · [Getty Open Content](https://www.getty.edu/projects/open-content-program/faqs/).
+
+### PDF and archive verification
+
+| Check | Result |
+| --- | --- |
+| Rendering | All 119 pages rendered in MuPDF at 108 dpi and PDFium at 72 dpi. Both renderers identified the same 29 visibly edited original pages. The other 88 originals were pixel-identical to Revision 13 at the respective test resolutions. |
+| Links and bookmarks | All 2,174 internal links and 164 bookmarks resolved within their target pages. All 1,260 external annotations contained well-formed HTTPS destinations, representing 718 distinct addresses. The geometry check found no conflicting target rectangles above its 0.12 pt tolerance. |
+| Index navigation | 792 formerly numeric-only page links gained descriptive labels. 213 links now position the reader at the relevant right-hand catalog column. Of 48 alphabetical destinations in each index-navigation system, 33 jump links and the corresponding 33 bookmarks moved to the correct column. |
+| Tagged reading order | Corrected 1,074 missing word spaces across 115 pages. Checked 9,383 reachable structure elements, 5,376 marked-content associations and 3,434 annotation mappings. All 377 figures carry alternative descriptions. |
+| Fast Web View | Reorganized the PDF for progressive loading when a server and viewer support it. qpdf checked the file syntax, encoded streams and linearization tables. Poppler confirmed the optimized flag. |
+| Artwork and fonts | All 377 image placements match their source positions and encoded artwork. The 13 distinct embedded font programs match Revision 13 by SHA-256. |
+| Catalogs | Confirmed catalog cards 001–163, Roman readings 01–46, horror collector entries 001–095 and Roman collector entries 01–09. All 108 distinct, visibly printed 13-digit ISBNs passed the check-digit test. |
+| Market and ratings data | Recalculated the median and both sample-size counts from all 163 dated rating records. Recounted all 95 horror collector statuses as 57 offered, 31 without an offer and seven sold. The 94 graded entries comprise 48 High and 46 Medium. |
+| Distribution | ZIP CRC and fresh extraction checked for the PDF, README, changelog and scoped license. |
+
+Verification covered the changed bibliographic, historical and market examples. Site availability and dealer inventory can change. The release did not receive a live check of every external address, physical-device testing or formal PDF/UA certification. Three inherited covers have lower print resolution than the rest. *Blackgas* on p. 5 is 151 ppi, *Strange Kiss* on p. 53 is 122 ppi and *Alix: The Black Claw* on p. 88 is 133 ppi.
+
+PDF SHA-256
+
+```text
+ec4faf07ead08f3ab152eb548c25c5b2be28d89dd2851fd3dc234981a0c1cd1a
+```
+
 ## Revision 13 — 2026-12-06
 
 PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,781,144 bytes · SHA-256 `c088c20bada507ab1d900bec2649dd69f6b3b136c4e24057383895547f21e071`

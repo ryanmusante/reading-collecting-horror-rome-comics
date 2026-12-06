@@ -1,48 +1,62 @@
 # Reading & Collecting: Horror and Rome in Comics
 
-An illustrated reference volume compiled and edited by Ryan Musante. Two reading guides and two collector’s catalogs bring together 323 entries across four parts, with 296 title-index headings. The guides help readers choose their next book; the catalogs document specific editions and dated market evidence. A work can appear in more than one part or binding.
+Compiled and edited by Ryan Musante. Revision 14 · 6 December 2026.
 
-[**Open the PDF**](Reading_and_Collecting_Horror_and_Rome_Final.pdf) · Revision 13 · Digital edition · 6 December 2026
+[Open the illustrated guide](Reading_and_Collecting_Horror_and_Rome_Rev14.pdf)
 
-## Contents
+Start on p. 5 for a horror recommendation, p. 77 for a Roman comic or p. 119 to compare a hardcover with a listing. The four parts contain 323 entries. A work can appear in more than one part or binding.
 
-| Section | Pages | Scope |
+## Find your place
+
+| Pages | Section | What you can do |
 | --- | --- | --- |
-| Contents and guide | 2–3 | Navigation, scope and reader note |
-| I · Reading Horror | 4–43 | 173 titles; three reading paths, 27 reading notes, companion readings and 163 illustrated catalog cards |
-| II · Collecting Horror | 44–75 | 95 specialist and independent-press hardcovers; edition evidence, dated prices and availability |
-| III · Reading Rome | 76–103 | 46 numbered readings; historical fiction, alternate history and related works |
-| IV · Collecting Rome | 104–109 | Nine numbered hardcovers, edition sources and a supplementary checklist |
-| Edition notes | 110 | Compilation method and edition scope |
-| Sources and cover art | 111 | Bibliographic sources and retained portrait attribution |
-| Index of titles | 112–114 | 296 headings |
-| Index of creators | 115–117 | 322 names from the reading and catalog credits |
+| 2–3 | Contents and reader’s guide | Jump to a part, index or worksheet. |
+| 4–43 | I · Reading Horror | Explore 173 titles through three reading paths, 27 numbered notes and 163 illustrated catalog cards. |
+| 44–75 | II · Collecting Horror | Identify 95 editions. Check the evidence guide on p. 45 and the recorded-sales and availability finder on p. 75. |
+| 76–103 | III · Reading Rome | Browse 46 numbered readings. The reading order is on p. 78 and the paired readings on p. 103. |
+| 104–109 | IV · Collecting Rome | Compare nine numbered hardcovers and supplementary editions. Use the quick checklist on p. 109. |
+| 110–111 | Edition notes and sources | Trace compilation decisions, market observation dates and image credits. |
+| 112–114 | Index of titles | Find a work under one of 296 headings, then follow its individual page references. |
+| 115–117 | Index of creators | Find 323 names credited in the two reading guides, Parts I and III. |
+| 118 | Rome by date | Follow four historical events to matching comics and historical sources. |
+| 119 | A hardcover in hand | Compare two documented examples. Print or annotate one worksheet per copy. |
 
-## Reading and collecting
+## Reading the records
 
-- Reading guides provide suggested reading order, notes on stories and English edition information. Collector catalogs distinguish binding, evidence, price and listing status; the horror reading catalog includes dated Goodreads averages and rating counts.
-- Entries link to edition, publisher, library, dealer, auction or image records where available. Representative covers do not necessarily depict the precise printing being cataloged.
-- Prices, availability, rating counts and other market observations are historical snapshots, not current offers. Evidence grades describe the supporting record, not a book's quality or investment value. Read the definitions on pp. 45 and 105 and the reader note on p. 3.
-- Use a dedicated PDF reader to access the linked contents, cross-references, 162 bookmarks and alphabetical jump rows in both indexes. Running footer links return to Contents, How to use and the title index. The PDF is intended for digital reading; the pages have four standardized heights.
+- A part and an entry number together identify a record. The printed folio matches the PDF page number.
+- A catalog score opens its Goodreads record. Each of the 163 horror catalog cards contributes one average to the median on p. 24. The rating count shows its sample size.
+- Collector entries distinguish an asking price, a completed sale and a list price. **Offered**, **sold** and **no offer** describe the cited listing on the observation date. A grade describes the evidence for an edition.
+- Some covers illustrate a work using a different printing. Use the publisher, year, ISBN, printing statement and physical features to match a particular copy. The Asterix note on p. 105 gives an example.
+- The paired covers on pp. 22 and 103 open their reading notes. Both indexes have clickable alphabetical jump rows and individual page links. The bookmarks panel also opens parts, reading notes and both new reference pages.
+- Pages have four heights. For a paper copy, select one page per sheet and **Fit to printable area** on Letter or A4. The worksheet on p. 119 has six writing lines.
 
-## PDF specifications
+## File details
 
-| Property | Value |
+| Property | Revision 14 |
 | --- | --- |
-| Language | English (en-US) |
-| Pages | 117 |
-| File size | 24,781,144 bytes (24.78 MB) |
-| Format | PDF 1.7; tagged, searchable text; unencrypted |
-| Page dimensions | 612 pt wide; heights of 468, 576, 684 or 792 pt |
-| Navigation | 162 bookmarks; 3,384 links (2,131 internal, 1,253 external) |
-| Artwork | 324 distinct displayed images; 377 placements |
-| Effective image resolution | 122–1,668 PPI; median 301 PPI; 374 placements at or above 200 PPI |
+| Format | Tagged, searchable PDF 1.7 with Fast Web View, English (en-US) |
+| Length and size | 119 pages, 23,558,729 bytes |
+| Page geometry | 612 pt wide, with heights of 468, 576, 684 or 792 pt |
+| Navigation | 164 bookmarks, 2,174 internal links and 1,260 external links |
+| Artwork | 377 placements of 324 distinct images |
 | Typography | Embedded Noto Serif Display, Noto Serif and Noto Sans |
 
-All retained image streams, their pixel dimensions and displayed scales are preserved from the original PDF. No additional artwork compression or downsampling has been performed. Three original covers remain below 200 PPI; resolution does not establish inherent sharpness. The latest structural checks cover all pages, internal navigation, annotation page references, figure bounds and accessibility mappings. Rendering comparisons in MuPDF and PDFium found no visual changes in the latest maintenance pass. Formal PDF/UA certification, exhaustive external link availability and factual verification, and physical device testing remain outstanding. A valid tag structure does not establish complete semantic accessibility.
+## Verify your copy
 
-See [CHANGELOG.md](CHANGELOG.md) for release history, verification details and the current PDF SHA-256 checksum.
+From the extracted directory, run the following command.
+
+```fish
+sha256sum Reading_and_Collecting_Horror_and_Rome_Rev14.pdf
+```
+
+Expected PDF SHA-256
+
+```text
+ec4faf07ead08f3ab152eb548c25c5b2be28d89dd2851fd3dc234981a0c1cd1a
+```
+
+The change history includes the audit findings, sources and verification limits. [Read the change history](CHANGELOG.md).
 
 ## License
 
-Original author-controlled text, tables, figures and layout © 2026 Ryan Musante, [CC BY 4.0](LICENSE). Third-party cover art, photographs, fonts and trademarks retain their respective rights. Sources and the retained Caesar portrait attribution are on p. 111.
+Original author-controlled text, tables, figures and layout © 2026 Ryan Musante, CC BY 4.0. Third-party artwork, photographs, fonts and trademarks retain their respective rights. Sources and the Getty portrait credit are on p. 111. [License and attribution](LICENSE).
