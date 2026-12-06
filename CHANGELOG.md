@@ -1,10 +1,22 @@
 # Changelog
 
-Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood. Revision labels and dates follow the printed edition notes; packaging and verification entries identify their own dates; entry numbers are those in effect at each revision (p. 110).
+Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Revision dates follow the edition notes; release maintenance is grouped under its editorial revision. Entry numbers are those in effect at each revision (p. 110).
 
 ## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,794,962 bytes · SHA-256 `93f82bc647d45ebe371fcfaa794bd4dd9d1e5789f6366a85c92c85915ea32885`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,804,268 bytes · SHA-256 `f81ece94ec1db113d7d1f97f4f9877bec79878128242da9ab6b4c6658dbba5d8`
+
+### Documentation and navigation maintenance
+
+- repo: reduce README to current scope, navigation, release facts, integrity and licensing; retain revision history and audit evidence here
+- navigation: eliminate 43 distinct-target link overlaps on pp. 2 and 78 by splitting adjacent clickable rectangles; preserve every link target, annotation and bookmark
+- verification: compare all 117 pages at 144 dpi with the readability-refined release; confirm pixel-identical renders, identical page content streams, extracted text, page labels, bookmarks and all 505 encoded content and resource streams
+- verification: compare 377 retained image placements (324 distinct encoded images) with the original; confirm identical pixel dimensions, encoded image bytes and display scales; effective PPI ranges from 122.2 to 1,668, median 300.6
+- verification: check all 3,336 link annotations (2,083 internal, 1,253 external, 703 distinct URL strings), printed page numbers, and 107 distinct ISBN-13 check digits; ISBN checksum validity does not verify edition assignment
+- design: retain the established typography, color system and section layouts; no further artwork manipulation or indiscriminate page cropping
+- license: reduce the release notice to scope, attribution and exclusions; preserve the supplied legal text byte-for-byte
+
+Current limits: three placements below 200 effective PPI (Blackgas p. 5, 151; Strange Kiss p. 53, 122; Alix: The Black Claw p. 88, 133). The remaining 374 placements meet or exceed 200 PPI (292 meet or exceed 300). No verified edition-matched replacements were available in the earlier search. Resolution is not a guarantee of inherent sharpness. The file has 451 link rectangles below 12 pt high; dense tables require smaller nonoverlapping targets. Formal PDF/UA validation, full contrast and device testing, and exhaustive external link and factual verification remain outstanding. W3C's [target-size guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) and [contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) inform future design work, but do not establish PDF conformance. [veraPDF validation](https://docs.verapdf.org/validation/) covers machine-verifiable PDF/UA requirements, not all human checks.
 
 ### Digital readability refinement
 
@@ -18,6 +30,8 @@ PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,794,9
 - metadata: identify the readability refinement without changing editorial revision numbering
 - repo: update README, LICENSE release notice, changelog and integrity manifest; record outstanding validation limits
 
+The 15 shortened pages were 2, 10, 12, 15–18, 42–43, 53, 68, 74, 108, 114 and 117. The number of link rectangles below 12 pt high fell from 2,267 to 451 at that stage. All 13 embedded font-program streams and 377 displayed image placements remained unchanged; page 117 was also rendered in Poppler. All 348 footer labels were checked.
+
 ### Earlier digital maintenance audit
 
 - accessibility: restore three missing link structure entries and parent-tree mappings on p. 111
@@ -29,6 +43,8 @@ PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,794,9
 - verification: check marked-content IDs, parent-tree entries, annotation structure, 1,221 numbered link labels, 703 distinct HTTPS URI strings, and absence of automatic actions, embedded files and forms
 - sources: confirm selected Roman edition metadata against publisher and distributor records; preserve historical observations and disclose remaining online verification limits
 - repo: update release hash and size; include a SHA256SUMS manifest covering all four distributed files
+
+Earlier maintenance compared pages at 72 dpi; all were pixel-identical at that stage. A nonpainted 1×1 dummy image resource remained; all 324 distinct displayed images retained their original data. No unmatched or duplicate marked-content IDs, missing marked-content parents or unrepresented link annotations were detected.
 
 ### Content and layout
 
@@ -47,10 +63,29 @@ PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,794,9
 - navigation: correct 52 outline destination coordinates; check all internal link and bookmark bounds and numbered-page footer navigation
 - verification: scan printed page numbers and 107 distinct ISBN-13 check digits; compare retained image stream hashes and original font program streams
 - accessibility: prune obsolete structure references and remove the unverified PDF/UA-1 declaration; do not claim fresh conformance certification
-- sources: spot-check selected publisher, distributor, museum and historical records; record sources and limitations in README
+- sources: spot-check selected publisher, distributor, museum and historical records; record sources and limitations in the release documentation
 - repo: rewrite README for the final digital edition, update the license scope notice without altering the CC BY 4.0 legal text, and distribute one verified ZIP
 
 The structural and integrity checks cover the full file. External factual verification is limited to the documented sample; existing dated ratings, prices, stock and other edition observations are not refreshed wholesale.
+
+### Online source spot-checks — 2026-12-06
+
+Selected bibliographic and historical claims were checked against currently retrievable primary or institutional records. These checks supplement the PDF's existing dated sources; they are not a fresh independent verification of every entry, every URL, every rating, every price, or every historical statement.
+
+| PDF topic | Source | Result |
+| --- | --- | --- |
+| Caesar portrait, pp. 1, 76, 111 | [Getty object 75.AA.46](https://www.getty.edu/art/collection/object/103T1E); [Getty Open Content](https://www.getty.edu/projects/open-content-program/) | Object identification and CC0 program supported |
+| Gyo edition, p. 8 | [VIZ](https://shop.viz.com/products/gyo-2-in-1-deluxe-edition) | ISBN 9781421579153 supported |
+| The Walking Dead Vol. 1, p. 10 | [Image Comics](https://imagecomics.com/comics/releases/the-walking-dead-vol-1-days-gone-bye-tp) | ISBN 9781582406725 and collected issues 1–6 supported |
+| 30 Days of Night Deluxe Book One, p. 13 | [Publisher distribution record](https://www.penguinrandomhouse.com/books/731198/30-days-of-night-deluxe-edition-book-one-by-steve-niles-ben-templesmith/9798887240473/) | ISBN 9798887240473 and IDW imprint supported |
+| Conquest | [Independent Publishers Group](https://www.ipgbook.com/conquest-products-9781775101543.php) | Title, 136 pages, cloth binding, ISBN 9781775101543 and historical adaptation premise supported |
+| Dead Romans | [Image Comics](https://imagecomics.com/comics/releases/dead-romans-hc-2) | Hardcover collection of issues 1–6 supported |
+| Caesar's Spy | [Publisher distribution record](https://www.penguinrandomhouse.com/books/801278/caesars-spy-by-written-by-jean-pierre-pecau/) | Titan Comics hardcover, 192 pages, ISBN 9781787746978 supported |
+| Caesar's elephant denarius, p. 81 | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/330161) | Date 49–48 BCE and religious implements supported |
+| Baths of Caracalla, p. 96 | [Turismo Roma](https://www.turismoroma.it/en/node/1108) | Construction chronology and frigidarium supported |
+| Heros the Spartan | [Book Palace](https://bookpalace.com/comic-strip-books/info_hts) | Publisher documents the 600-copy limited edition |
+
+The publisher and museum checks establish the specific facts listed above only. Live link response status and edition-by-edition source accuracy for the entire catalog have not been exhaustively checked. Original source observations are preserved with their dates rather than silently replaced with current values.
 
 ## Revision 12 — 2026-12-03
 
