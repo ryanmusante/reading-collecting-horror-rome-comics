@@ -2,20 +2,20 @@
 
 Two illustrated reading guides and two collector's catalogs, compiled and edited by Ryan Musante. The volume contains 323 part entries, including repeated works in different parts or editions, with 296 title-index headings.
 
-[Open the final PDF](Reading_and_Collecting_Horror_and_Rome_Final.pdf) · Revision 13 · 6 December 2026 · 117 pages · 24.80 MB (23.65 MiB)
+[Open the final PDF](Reading_and_Collecting_Horror_and_Rome_Final.pdf) · Revision 13 · 6 December 2026 · 117 pages · 24.79 MB (23.65 MiB)
 
 ## Release details
 
 | Field | Value |
 | --- | --- |
-| Edition | Revision 13, final digital edition (maintenance update) |
+| Edition | Revision 13, final digital edition (readability refinement) |
 | First compiled | November 2026 |
 | Revised | 2026-12-06 |
 | Author | Ryan Musante (compiler and editor) |
 | Language | English (en-US) |
 | Format | PDF 1.7, tagged; variable page heights for digital reading |
-| File size | 24,795,441 bytes |
-| SHA-256 | `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845` |
+| File size | 24,794,962 bytes |
+| SHA-256 | `93f82bc647d45ebe371fcfaa794bd4dd9d1e5789f6366a85c92c85915ea32885` |
 | License | [CC BY 4.0](LICENSE) for original author-controlled material; third-party rights excluded |
 
 ## Contents
@@ -38,11 +38,19 @@ The original 119-page edition was reduced without downsampling or re-encoding it
 
 The four parts and all 323 catalog/reading entries retain their original page ranges. This is the only distributed PDF; there is no separate print edition. The 117-page PDF retains its original width, with variable page heights.
 
-## Maintenance audit — 2026-12-06
+## Digital readability refinement — 2026-12-06
+
+The final digital edition retains the established cover, color palette, original artwork, typography families and editorial revision number. Fifteen sparse pages (2, 10, 12, 15–18, 42–43, 53, 68, 74, 108, 114 and 117) have shorter digital page boundaries; the closing colophon is repositioned beneath the creator index. All 348 footer navigation labels are 8 pt, with wider spacing and 28 pt high clickable targets. Selectively enlarge 570 catalog lines and 675 index lines to 8 pt where the existing column allows it; denser lines retain their original type sizes. Darken selected muted text colors and separators. The number of link rectangles shorter than 12 pt fell from 2,267 to 451; the remaining smaller rectangles are retained to avoid overlapping nearby links or content. This is a targeted refinement, not a complete reflow or a certified accessibility redesign.
+
+All 117 pages were rendered in MuPDF after the changes. Selected layouts were visually inspected, and page 117 was additionally rendered using Poppler. Every page retains its extracted non-whitespace text sequence, all 377 displayed image placements retain their encoded bytes, pixel dimensions and display coordinates, and all 13 embedded font program streams match the preceding release. The 114 outline entries and their destination coordinates, all 3,336 link targets and the printed page numbers are unchanged. All 348 footer labels resolve to their expected links; the marked-content and annotation structure checks pass. No additional image compression, resampling, artificial sharpening, or upscaling was applied. The rendering resolution is only a temporary inspection setting, not a property assigned to the PDF images.
+
+Three original image placements fall below 200 effective PPI: Blackgas (p. 5), Strange Kiss (p. 53), and Alix: The Black Claw (p. 88). Edition-matched higher-resolution replacements could not be confirmed in the checked sources or among the existing embedded images; retain the originals rather than substitute mismatched art. The other 374 placements are at least 200 PPI. Effective PPI does not measure inherent image sharpness. All existing images are unchanged. Full PDF/UA-1 conformance, comprehensive contrast testing, device-specific viewer compatibility and every external URL's live availability remain unverified; no fast-web-view claim is made.
+
+## Earlier maintenance audit — 2026-12-06
 
 The editorial revision stays at 13 because the maintenance update does not change visible page content. It restores three missing annotation structure entries on p. 111, tags the revision note and retained-photo heading/paragraph as real content, restores source-before-portrait reading order, corrects the moved portrait's structure bounding box, and updates three stale accessible contents labels on p. 2. Digital trim and bleed boundaries are aligned with the visible crop on all 30 shortened pages; the original MediaBox is retained to avoid changing coordinate systems. Explicit numerical page labels and a scoped rights notice in XMP metadata were added.
 
-All 117 pages were rendered at 72 dpi in MuPDF and compared pixel-for-pixel against the preceding Revision 13 release; every page matched. All extracted page text, link rectangles, targets, and bookmark destinations also match. The maintenance changes do not remove or recompress any displayed content. All 324 distinct displayed images (377 placements) retain the original encoded image bytes and pixel dimensions; the 1×1 dummy image resource left by earlier deletion work is not painted anywhere. All 13 detected embedded font-program streams match the original.
+During the earlier maintenance audit, all 117 pages were rendered at 72 dpi in MuPDF and compared pixel-for-pixel against the preceding Revision 13 release; every page matched. This comparison predates the visible readability refinement above. At that earlier stage, extracted page text, link rectangles, targets, and bookmark destinations also matched. The maintenance changes do not remove or recompress any displayed content. All 324 distinct displayed images (377 placements) retain the original encoded image bytes and pixel dimensions; the 1×1 dummy image resource left by earlier deletion work is not painted anywhere. All 13 detected embedded font-program streams match the original.
 
 The structure audit found no unmatched or duplicate marked-content IDs, missing marked-content parent entries, or unrepresented link annotations in the repaired file. All 1,221 internal annotations whose accessible label specifies a page number match the target page; all 3,336 annotation rectangles and 114 bookmarks remain in bounds. The 703 distinct external URI strings are syntactically valid HTTPS URLs. No JavaScript, file attachments, automatic document/page actions, encryption or interactive forms were detected. This is a structural audit, not formal PDF/UA certification or a live test of every external site.
 
@@ -104,7 +112,7 @@ Extract the archive and run:
 sha256sum Reading_and_Collecting_Horror_and_Rome_Final.pdf
 ```
 
-Expected SHA-256: `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845`.
+Expected SHA-256: `93f82bc647d45ebe371fcfaa794bd4dd9d1e5789f6366a85c92c85915ea32885`.
 
 To verify all distributed files after extracting the ZIP:
 

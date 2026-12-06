@@ -4,9 +4,21 @@ Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entr
 
 ## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,795,441 bytes · SHA-256 `6da7769b4760767f4db1b2d741782a13a2e91907bbef793b98445e61cbbef845`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,794,962 bytes · SHA-256 `93f82bc647d45ebe371fcfaa794bd4dd9d1e5789f6366a85c92c85915ea32885`
 
-### Digital maintenance audit
+### Digital readability refinement
+
+- layout: shorten 15 sparse pages without changing the page count; move the closing colophon closer to the index
+- type: enlarge 570 catalog lines and 675 index lines to 8 pt where column width permits
+- navigation: enlarge all 348 footer labels to 8 pt and widen and enlarge their clickable targets to 28 pt high
+- navigation: expand small link rectangles where space permits; retain small targets where expansion would cause conflicts
+- contrast: darken selected muted metadata and text separators
+- images: retain the three lower-resolution covers pending verified edition-matched higher-resolution originals; preserve every image stream and placement
+- verification: render all 117 pages, compare text sequences, image bytes and display coordinates, font programs, link targets, page numbers, bookmarks and marked-content structure; render the closing page in Poppler
+- metadata: identify the readability refinement without changing editorial revision numbering
+- repo: update README, LICENSE release notice, changelog and integrity manifest; record outstanding validation limits
+
+### Earlier digital maintenance audit
 
 - accessibility: restore three missing link structure entries and parent-tree mappings on p. 111
 - accessibility: tag the new revision note and retained-photo heading and paragraph; restore reference reading order and portrait bounds
