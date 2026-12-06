@@ -1,10 +1,50 @@
 # Changelog
 
-Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Revision dates follow the edition notes; release maintenance is grouped under its editorial revision. Entry numbers are those in effect at each revision (p. 110).
+Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Revision dates follow the edition notes; release maintenance is grouped under its editorial revision. Entry numbers are those in effect at each revision. The edition notes on p. 110 describe the compilation; this file retains the detailed revision history.
 
 ## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,804,268 bytes · SHA-256 `f81ece94ec1db113d7d1f97f4f9877bec79878128242da9ab6b4c6658dbba5d8`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,939,788 bytes · SHA-256 `9bad6b63e55820cea4540b65790876f56116fdc72955060f75406aee58da779a`
+
+### Index navigation and four-file release
+
+- navigation: add 48 directly clickable alphabetical jump targets to pp. 112 and 115 (24 per index); use existing embedded Noto Sans SemiBold, 8 pt labels and nonoverlapping 18.7 × 15 pt targets
+- accessibility: tag all 48 new link annotations and their visible text; insert the navigation groups into the index reading order and extend the page and annotation parent-tree mappings
+- layout: relocate the two index-opening divider rules to accommodate the jump rows; leave every existing index entry in place
+- viewer: request single-column continuous layout in supporting readers; preserve user control of the viewer
+- verification: render all 117 pages at 108 dpi with six parallel workers; confirm 115 pages are pixel-identical and differences on pp. 112 and 115 are confined to the new navigation bands; verify original text and text positions outside those bands
+- verification: compare 377 image placements (324 distinct encoded image streams) against the original 119-page PDF and preceding release; confirm matching raw stream hashes, pixel dimensions and displayed dimensions; compare all 13 embedded font program hashes
+- verification: preserve all 162 bookmark records and 3,336 original link records; verify 48 new targets against their corresponding alphabetical headings, all 3,384 link rectangles and internal destinations, and absence of conflicting target overlaps
+- verification: validate page-level marked-content mappings and all 3,384 annotation structure references; verify printed numbering on pp. 2–117; extract all 117 pages using Poppler with no Unicode replacement characters; independently render both changed pages using Poppler
+- repo: keep exactly four files (PDF, README, CHANGELOG and LICENSE); remove the standalone SHA256SUMS manifest from distribution and record the current PDF checksum here
+
+The PDF remains below 25,000,000 bytes. Image and font streams are unchanged. The two edited text content streams retain their existing lossless Flate encoding; no image recompression, downsampling or text rasterization occurred. An incremental save keeps the file within the size limit. A full rewrite was tested and rejected for size. Full PDF/UA validation, exhaustive online source and device testing, higher-resolution edition-matched cover replacements, full typography reflow and Fast Web View remain outstanding. No claim of formal accessibility conformance is made.
+
+To verify the PDF after extraction:
+
+```fish
+sha256sum Reading_and_Collecting_Horror_and_Rome_Final.pdf
+```
+
+Compare the result with the SHA-256 recorded at the start of this revision.
+
+
+### Standardized digital edition
+
+Prior release: PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,799,374 bytes · SHA-256 `32897466c5b32c9bf1af562efe989f53d4ebbb04915b4399b8ab6a7c54bd6c9e`
+
+- layout: standardize 117 pages to four heights (468, 576, 684 and 792 pt); maintain 612 pt width, original artwork scales and established typography
+- layout: adjust 39 page heights, normalize footer baselines and align 80 part/reference tabs; preserve all printed page numbers
+- typography: enlarge 154 isolated text objects to 8 pt on pp. 6, 45, 77, 78, 105 and 110 where measured space permits; preserve densely packed text where reflow would be required
+- contrast: darken 106 muted text operators without changing the cover or graphic palette
+- navigation: add 48 alphabetical index bookmarks while preserving all 114 existing outline destinations; enlarge 864 narrow link targets without creating conflicting overlaps
+- reference: simplify p. 110 into compilation methodology and current edition notes; retain the detailed historical record in this changelog and remove 13 obsolete marked-content elements and their structure references
+- metadata: synchronize the digital edition label and modification date
+- verification: render all 117 pages at 108 dpi using six parallel workers; compare image streams, placement dimensions and bounding boxes, embedded font programs, text character inventories on 116 unchanged-content pages, all 3,336 link destinations, printed page numbers and all 162 bookmark bounds; verify 107 distinct ISBN-13 checksums and all page-level marked-content and link-parent mappings
+- verification: compare all 377 retained image placements against the original 119-page PDF; all encoded bytes, pixel dimensions and displayed dimensions match; Poppler extracts all 117 pages
+- repo: reduce README to current publication scope and instructions; retain license text and regenerate the integrity manifest
+
+The page height distribution is 74 full, 25 medium, 12 compact and 6 short pages. Page 110 is the only intentional textual rewrite. The number of link rectangles narrower than 12 pt (with a 0.01 pt numerical tolerance) is 60; 451 remain shorter than 12 pt. The 12 pt criterion is a local usability heuristic, not accessibility certification. Three low-resolution covers remain unchanged; no verified replacement was obtained. Complete source reflow, on-page alphabetical link strips, device testing, exhaustive semantic accessibility validation and external factual/link verification remain outstanding. QPDF and veraPDF are unavailable in this environment; the file is not linearized. The [veraPDF validation documentation](https://docs.verapdf.org/validation/) and [PDF Association Matterhorn Protocol](https://pdfa.org/resource/the-matterhorn-protocol/) distinguish automated checks from human review. No PDF/UA conformance claim is made. A full source rebuild requires the original editable publication assets, which were not supplied.
 
 ### Documentation and navigation maintenance
 
@@ -16,7 +56,7 @@ PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,804,2
 - design: retain the established typography, color system and section layouts; no further artwork manipulation or indiscriminate page cropping
 - license: reduce the release notice to scope, attribution and exclusions; preserve the supplied legal text byte-for-byte
 
-Current limits: three placements below 200 effective PPI (Blackgas p. 5, 151; Strange Kiss p. 53, 122; Alix: The Black Claw p. 88, 133). The remaining 374 placements meet or exceed 200 PPI (292 meet or exceed 300). No verified edition-matched replacements were available in the earlier search. Resolution is not a guarantee of inherent sharpness. The file has 451 link rectangles below 12 pt high; dense tables require smaller nonoverlapping targets. Formal PDF/UA validation, full contrast and device testing, and exhaustive external link and factual verification remain outstanding. W3C's [target-size guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) and [contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) inform future design work, but do not establish PDF conformance. [veraPDF validation](https://docs.verapdf.org/validation/) covers machine-verifiable PDF/UA requirements, not all human checks.
+Current limits: three placements below 200 effective PPI (Blackgas p. 5, 151; Strange Kiss p. 53, 122; Alix: The Black Claw p. 88, 133). The remaining 374 placements meet or exceed 200 PPI (292 meet or exceed 300). No verified edition-matched replacements were available in the earlier search. Resolution is not a guarantee of inherent sharpness. At that stage, the file had small link rectangles below 12 pt high; dense tables require smaller nonoverlapping targets. Formal PDF/UA validation, full contrast and device testing, and exhaustive external link and factual verification remain outstanding. W3C's [target-size guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) and [contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) inform future design work, but do not establish PDF conformance. [veraPDF validation](https://docs.verapdf.org/validation/) covers machine-verifiable PDF/UA requirements, not all human checks.
 
 ### Digital readability refinement
 
