@@ -4,9 +4,40 @@ Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Revi
 
 ## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,939,788 bytes · SHA-256 `9bad6b63e55820cea4540b65790876f56116fdc72955060f75406aee58da779a`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,781,144 bytes · SHA-256 `c088c20bada507ab1d900bec2649dd69f6b3b136c4e24057383895547f21e071`
+
+### Figure geometry, annotation page references and renderer regression
+
+- accessibility: correct 48 stale figure layout bounding boxes across 29 pages; match all 377 figure tags to their actual image operators, marked-content IDs and resource references; preserve the five intentional image clipping rectangles
+- navigation: add explicit containing-page references to 43 link annotations on the cover and four part openers; verify all 3,384 annotations refer to their actual containing pages; retain link geometry, visible labels and destinations
+- metadata: simplify the XMP release label to Revision 13 — digital edition and record the application/pdf format; retain document information, original authorship, language, scoped rights and revision date
+- verification: independently parse page graphics-state transformations and local clipping rectangles with pypdf and compare all 377 figure bounds (maximum coordinate difference about 0.011 pt); check all 9,283 reachable structure elements, 5,304 marked-content associations and 3,384 annotation references with no mapping errors
+- verification: compare all 117 pages with MuPDF at 144 dpi and PDFium at 72 dpi using six parallel workers; find no changed rendered pixels in either renderer; confirm identical MuPDF and Poppler text extraction and all encoded page-content streams
+- verification: confirm all 470 nonstructural, nonmetadata encoded streams remain identical as a multiset; compare all 377 retained image placements and 13 embedded font-program hashes directly against the supplied original PDF; verify identical pixel dimensions and effective image scales, with no image recompression, downsampling or text rasterization
+- verification: retain all 162 bookmark records, 3,384 link destinations and rectangles, explicit decimal page labels and page geometry; find no out-of-bounds destinations, conflicting target overlaps or unexpected link actions; check 984 strictly numeric page-link labels, 703 distinct HTTPS URI strings and 107 distinct ISBN-13 check digits
+- repo: update the README release specifications and the PDF checksum; preserve the complete earlier revision history and LICENSE byte-for-byte; package exactly four root-level files without ZIP compression
+
+The figure bounding boxes and annotation references are structural metadata, not changes to the visible artwork or link rectangles. PDFium and MuPDF render comparisons used temporary bitmaps only. Formal PDF/UA validation, semantic accessibility review, verified higher-resolution edition-specific cover replacements, complete typography reflow, Fast Web View, exhaustive online factual and link verification, and physical-device testing remain outstanding. This pass is intentionally limited to verified improvements and does not establish formal PDF accessibility conformance.
+
+Prior release: PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,780,687 bytes · SHA-256 `2c7deeccaf784833e4d07584c5ae137d462a1223fabb0e3dda7d8810334ba064`
+
+
+### Structural optimization, accessibility integrity and navigation refinement
+
+- pdf: compact duplicate and redundant objects and repack non-stream PDF objects into object streams; retain the PDF 1.7 format, encoded page-content streams, original artwork, embedded font programs, page geometry and XMP metadata
+- navigation: enlarge 255 existing link rectangles across 20 pages when the surrounding text and existing links allow; preserve every destination and annotation label; reduce targets shorter than 12 pt from 451 to 211 and narrower than 12 pt from 60 to 41 (0.01 pt numerical tolerance)
+- verification: compare all 117 pages at 144 dpi using six parallel workers; confirm identical render pixels, extracted text, encoded page-content streams, artwork placements and page boxes; confirm identical Poppler layout-text extraction
+- verification: compare 377 image placements (324 distinct encoded streams) with the supplied original PDF; retain pixel dimensions, displayed scales and raw encoded bytes; verify all 13 distinct embedded font-program hashes; 374 placements meet or exceed 200 PPI and 292 meet or exceed 300 PPI
+- verification: check all 162 bookmark records, all 3,384 link destinations, the exact geometry of all 255 intended rectangle changes, 1,221 numbered annotation labels, 703 distinct HTTPS URI strings, 107 distinct ISBN-13 check digits and printed page numbers; detect no out-of-bounds links or conflicting overlaps
+- accessibility: traverse all 9,283 reachable structure elements; verify parent links, all 5,304 marked-content associations and 3,384 annotation object references in both directions; find no duplicate or unrepresented associations; confirm all 377 figure elements have nonempty alternative descriptions
+- security: confirm no automatic document or page actions, embedded file attachments, forms, JavaScript or encryption detected; permitted annotation actions are internal GoTo and HTTPS URI links
+- repo: expand README with publication contents, use instructions, technical specifications, evidence scope and rights; retain detailed historical changes here; preserve the original license legal text and scoped attribution; distribute exactly four root-level files, with no standalone checksum file
+
+The PDF is 159,101 bytes smaller than the preceding release. Object-stream packaging is lossless and applies to PDF structural objects, not the encoded page content, artwork or font streams. The 246 distinct remaining rectangles below 12 pt in either dimension were retained because the conservative expansion rules could not safely enlarge them without conflicts. All 117 page renders are pixel-identical to the preceding edition; no visible redesign was needed. No new online factual verification or external URL availability testing was conducted in this maintenance pass. Full PDF/UA certification, complete source reflow, genuine higher-resolution replacements for the three low-PPI covers, Fast Web View and physical device testing remain outstanding. The checks establish mechanical integrity, not comprehensive semantic accessibility or factual accuracy.
 
 ### Index navigation and four-file release
+
+Prior release: PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,939,788 bytes · SHA-256 `9bad6b63e55820cea4540b65790876f56116fdc72955060f75406aee58da779a`
 
 - navigation: add 48 directly clickable alphabetical jump targets to pp. 112 and 115 (24 per index); use existing embedded Noto Sans SemiBold, 8 pt labels and nonoverlapping 18.7 × 15 pt targets
 - accessibility: tag all 48 new link annotations and their visible text; insert the navigation groups into the index reading order and extend the page and annotation parent-tree mappings
