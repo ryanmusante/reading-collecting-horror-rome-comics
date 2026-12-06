@@ -1,24 +1,32 @@
 # Changelog
 
-Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood. Revision labels and dates are those printed in the PDF, except the final digital release and `repo:` dates, which are packaging dates; entry numbers are those in effect at each revision (p. 110).
+Changes to *Reading & Collecting: Horror and Rome in Comics*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood. Revision labels and dates follow the printed edition notes; packaging and verification entries identify their own dates; entry numbers are those in effect at each revision (p. 110).
 
-## Revision 12 — final digital release — 2026-12-06
+## Revision 13 — 2026-12-06
 
-PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 119 pages · 24,880,693 bytes · SHA-256 `d34fdb5fc5319e7d37268fc23cdc22d302d776de204087d9df6fd920acdd55b6`
+PDF: `Reading_and_Collecting_Horror_and_Rome_Final.pdf` · 117 pages · 24,811,776 bytes · SHA-256 `43ac964c0a4018cd8ea7e7f350309657a1112b31b7867356ff94b6cb1fb2ba98`
 
-The printed editorial revision remains Revision 12 (2026-12-03); this is a distribution and layout update, not a new editorial revision.
+### Content and layout
 
-- pdf: reduce file size from 28,157,077 to 24,880,693 bytes without re-encoding retained image streams or downsampling images
-- photos: remove 30 contextual photographs and their repeated thumbnails (60 placements); retain comic covers and the Caesar portrait
-- credits: retain photograph captions, attribution and source links
-- layout: remove empty image frames and reorganize 32 affected pages
-- layout: shorten 30 pages and reposition footers without changing page numbering
-- text: retain the original searchable text, font sizes and embedded font resources
-- navigation: adjust affected internal destinations and preserve all 115 bookmarks and 3,492 links
-- accessibility: remove obsolete image tags; retain the existing PDF/UA-1 declaration pending fresh conformance testing
-- verification: compare retained image streams, image dimensions, text and navigation against the original revision; leave live external link availability untested
-- repo: update README and license scope notice; retain the unmodified CC BY 4.0 legal text
-- repo: distribute one final digital PDF with README, CHANGELOG and LICENSE in a single ZIP; omit alternate print editions
+- pdf: reduce the original 28,157,077-byte PDF without re-encoding retained images or changing their pixel dimensions
+- photos: remove 30 unique contextual photographs and 60 placements, including repeated thumbnails; retain cover art and Caesar portrait
+- layout: eliminate empty photo frames and shorten affected pages for digital reading
+- captions: delete obsolete photo credits and photo-only descriptions; retain or rewrite useful historical context
+- reference: replace the former pp. 111–113 appendix with Sources and cover art on p. 111
+- reference: retain bibliographic source notes and the Caesar portrait attribution
+- index: move the title index to pp. 112–114 and the creator index to pp. 115–117
+- edition: update the cover revision date, contents, and edition notes; preserve all four part ranges and 323 entries
+
+### Navigation and verification
+
+- navigation: remove links associated with deleted material and consolidate duplicate source bookmarks; retain 114 bookmarks and 3,336 links
+- navigation: correct 52 outline destination coordinates; check all internal link and bookmark bounds and numbered-page footer navigation
+- verification: scan printed page numbers and 107 distinct ISBN-13 check digits; compare retained image stream hashes and original font program streams
+- accessibility: prune obsolete structure references and remove the unverified PDF/UA-1 declaration; do not claim fresh conformance certification
+- sources: spot-check selected publisher, distributor, museum and historical records; record sources and limitations in README
+- repo: rewrite README for the final digital edition, update the license scope notice without altering the CC BY 4.0 legal text, and distribute one verified ZIP
+
+The structural and integrity checks cover the full file. External factual verification is limited to the documented sample; existing dated ratings, prices, stock and other edition observations are not refreshed wholesale.
 
 ## Revision 12 — 2026-12-03
 
