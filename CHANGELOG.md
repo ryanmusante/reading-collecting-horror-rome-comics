@@ -1,12 +1,75 @@
 # Changelog
 
-This guide follows **Keep a Changelog 1.1.0** using numbered editorial revisions. Dated headings identify individual editions or the documented period for a group of revisions. Maintenance and entry numbers belong to the edition being described. Page 110 explains how the guide was compiled. [Changelog format](https://keepachangelog.com/en/1.1.0/).
+This guide follows **Keep a Changelog 1.1.0** using numbered editorial revisions. Dated headings identify individual editions or the documented period for a group of revisions. Maintenance and entry numbers belong to the edition being described. Page 107 of the current edition explains how the guide was compiled. [Changelog format](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## Revision 16 - 2026-12-10
+
+[Open the 115-page illustrated guide](Reading_and_Collecting_Horror_and_Rome_Rev16.pdf) · 24,338,634 bytes.
+
+### Changed
+
+- Compressed the PDF object structure to meet the 25 MB limit. All 115 pages rendered identically in the before-and-after comparison, and all 377 artwork placements retained their image data and dimensions.
+- Combined adjacent Roman readings on three pages and placed the edition notes alongside the source and artwork credits. All 323 entries and both indexes are retained.
+- Updated the contents, printed folios, cross-references, bookmarks and link destinations for the new pagination. Removed twelve duplicate footer links on the consolidated pages.
+- Folded the former “About this edition” release note into this changelog. The chronology is on p. 114 and the printable hardcover worksheet is on p. 115.
+
+| Revision 15 pages | Revision 16 page | Material |
+| --- | ---: | --- |
+| 80–81 | 80 | The Last Battle and Caesar in Gaul |
+| 82–83 | 81 | The Eagles of Rome and the court and Senate readings |
+| 97–98 | 95 | The Trigan Empire and Prince Valiant |
+| 110–111 | 107 | Edition notes, sources and artwork credits |
+
+### Verification
+
+- Matched all 377 image placements to the preceding PDF by image content, pixel dimensions and printed size.
+- Measured effective resolution using the lower of the horizontal and vertical ppi values for each placement. At the specified print size, 265 exceed 300 ppi, 36 equal 300 ppi, 74 fall between 200 and 300 ppi, and two fall below 200 ppi. The lowest are *Strange Kiss* on p. 53 (122 ppi) and *Alix: The Black Claw* on p. 86 (133 ppi).
+- Verified 164 bookmarks, 2,171 internal links, 1,431 external link annotations and 161 catalog ISBN check digits.
+- Tested all four archive members and matched the extracted PDF to the standalone release by SHA-256.
+
+PDF SHA-256
+
+```text
+72cfb5f20ec41ef44509f799d27403179f03e320691cf49371609c33dd8ea215
+```
+
+## Revision 15 - 2026-12-10
+
+`Reading_and_Collecting_Horror_and_Rome_Rev15.pdf` · 119 pages · 26,331,396 bytes.
+
+### Changed
+
+- Replaced the dated Goodreads ratings on the 163 horror catalog cards with edition records. The catalog now links 161 print ISBNs and two single issues (pp. 24–43).
+- Consolidated repeated edition details and identified shared stories across collections. Page 110 accounts for 27 references to editions covered elsewhere. The four parts retain their original numbering and all 323 entries.
+- Revised the 95 horror collector records. Eight document completed sales, 86 have another kind of price record, and one has an unresolved price. The market table on p. 46 and the 38-title finder on p. 75 use the revised categories.
+- Updated historical captions, chronology sources and Roman edition records. The nine numbered Roman collector entries identify the relevant binding and price type (pp. 104–109).
+
+### Fixed
+
+- Distinguished the standard 240-page *Crossed* hardcover from the 256-page C2E2 edition, limited to 750 copies (pp. 25, 41, 48).
+- Matched the US$101 winning bid for *The Eyes of the Cat* to its numbered hardcover (p. 64). The *30 Days of Night* worksheet now identifies the two partially detached spines and includes the buyer’s premium in the comparison (pp. 47, 119).
+- Flagged the unverified price of the exclusive red-and-black *Misty* cover, conflicting run sizes for copy 40 of *In the Dark*, and conflicting descriptions of the 1971 Ward Lock *Alix* binding. Each entry links to its supporting records.
+
+### Verification
+
+| Check | Result |
+| --- | --- |
+| Layout and artwork | All 119 page dimensions and 377 image placements match Revision 14. |
+| Navigation | All 2,183 internal links retain their destinations and clickable regions. The PDF contains 164 bookmarks and 1,431 external links. |
+| Edition identifiers | All 161 catalog ISBNs pass the ISBN-13 check-digit test. Each ISBN and both single-issue references have a clickable source. |
+| Distribution | The ZIP contains the PDF, README, changelog and license. All four pass the ZIP integrity test and reproduce the release files byte for byte. |
+
+PDF SHA-256
+
+```text
+fb624bcd2905ad133b0807d1d0bddc5a509ad77e6a585df6ab13255164d0abcd
+```
+
 ## Revision 14 - 2026-12-06
 
-[Open the revised PDF](Reading_and_Collecting_Horror_and_Rome_Rev14.pdf) · 119 pages · 23,943,820 bytes.
+`Reading_and_Collecting_Horror_and_Rome_Rev14.pdf` · 119 pages · 23,943,820 bytes.
 
 The Revision 14 ZIP contains exactly four files at its top level.
 
