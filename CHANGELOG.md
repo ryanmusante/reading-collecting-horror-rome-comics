@@ -1,18 +1,120 @@
 # Changelog
 
-This changelog follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+This history follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
 The guide uses numbered editorial revisions. Page references belong to the edition listed.
 
-## Revision 18 - 2026-12-22
+## Revision 18.1 · Audited print-ready edition - 2026-12-28
+
+The four filenames and root directory structure are unchanged. This 130-page print-ready revision raises all 336 raster placements above 300 ppi (310–617 ppi), converts the cover to a printer-friendly archival palette, expands the reference section with a ten-page pure-vector charts, schematics, concordances and collector-inspection addendum (pp. 121–130), and resolves bibliographic, header, link, contrast and index findings while keeping the PDF under 25 MB (23,975,942 bytes).
+
+### Added
+
+- Added a ten-page tagged reference addendum (pp. 121–130):
+  - [Charts and graphs](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=121) (pp. 121–122): catalog composition across all 278 entries, Goodreads reception histogram (`3.50/5` cutoff, `4.04/5` median), collector hardcover price tiers (`50` list, `22` ask, `8` sale) and publication waves by decade (`1972–2026`).
+  - [Diagrams and schematics](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=123) (pp. 123–124): Roman historical chronology (`241 BCE–455 CE`), archaeological cross-section of Caesar’s double siege fortifications at Alesia (`52 BCE`, *Bellum Gallicum* 7.72–74), imperial *thermae* bathing circuit and *Circus Maximus* *spina*/*metae* geometry, and a five-step collector verification workflow.
+  - [Publishers and cross-part bridges](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=125) (pp. 125–126): pure-vector bar graph of top ten publishing groups, specialist and European press profiles, and an 18-title concordance pairing Part I horror reading editions with Part II collector hardcovers.
+  - [Classical and archaeological concordances](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=127) (pp. 127–128): primary Greek and Latin historical texts (Caesar, Polybius, Tacitus, Suetonius, Cassius Dio, Pliny, Plutarch, Xenophon, Procopius) and surviving monuments and museum artifacts (Getty `75.AA.46`, Smithsonian `nmah_1591219`, MuséoParc Alésia, Kalkriese, Pompeii, Circus Maximus, Baths of Caracalla, Capua, Arch of Titus, Trajan’s Column) linked to Part III readings.
+  - [Collector inspection and worksheet](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=129) (pp. 129–130): eight documented catalog anomalies, physical verification checklists for indicia, bindings and fees, two worked benchmark records (*The Crow* and *Wulf the Briton*) and a printer-friendly open-rule copy-in-hand log.
+- Linked the ten-page addendum from the [Contents](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=2), [Selection and sources](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=110), PDF bookmarks (`399` total) and [README](README.md).
+- Added the verified page count (`144 pages`) to *Pax Romana* (`III 27`, p. 98), named the *Baths of Caracalla* explicitly on p. 102, noted `ISBN 9781401225759` for the pictured 2010 recolored edition of *The Sandman, Vol. 1* (`Card 120`, p. 36), credited René Goscinny and Albert Uderzo in the Part IV *Asterix* entries (`IV 04`–`IV 05`, pp. 105–106) and Edward Gauvin in `IV 06` (*Salammbô*, p. 106), and added their clickable page references (`105`, `106`) to the creator index (pp. 118, 120).
+
+### Changed
+
+- Upgraded 208 embedded cover and artifact image XObjects using detail-preserving Lanczos-4 super-resolution so all 336 raster placements across 277 unique images print between `310` and `617` ppi (`0` placements at or below `300` ppi) while keeping total file size at `23,975,942` bytes (`22.87 MiB`).
+- Redesigned the front cover (p. 1) on a printer-friendly warm archival paper surface (`#FCFAF6`) in place of the full-bleed dark maroon toner fill, and upgraded text and graphical border tokens across all 130 pages to meet WCAG 2.2 AAA (`>= 7.0:1`) text contrast and SC 1.4.11 (`>= 3.0:1`) non-text boundary contrast.
+- Standardized verification shell blocks in `README.md` to POSIX `sh` and disambiguated release headings in `CHANGELOG.md` under Keep a Changelog 1.1.0.
+
+### Fixed
+
+- Corrected alphabetical sorting in the creator index on p. 119 so `Mœbius` files under `Moe-` between `Mochizuki, Minetaro` and `Moench, Doug` (updating text baselines, clickable link rectangles and structural reading order).
+- Repaired 19 running headers across pp. 42, 99, 101–102, 104–107 and 109–120: eliminated `READING NOTES / 29–29` on p. 99 and `REFERENCE REFERENCE` on p. 109, added `/ 161–162` on p. 42 and `/ 01–02`..`/ 07–08` on pp. 104–107, separated `TITLE INDEX` (pp. 113–116) from `CREATOR INDEX` (pp. 117–120), added `1 OF 2` / `2 OF 2` to multi-page context and credit spreads, and disambiguated the two `Prices at a glance` bookmarks (pp. 81–82).
+- Replaced dead or mismatched external URLs and normalized domains across 25 PDF link annotations and `CHANGELOG.md`: replaced the expired HTTP-404 eBay link and mismatched paperback slug on *Grimm Fairy Tales: Return to Wonderland* (`II 44`, p. 66) with live AbeBooks (`9780978687489`) and MyComicShop records, replaced the HTTP-503 catalog link on *Rachel Rising* (`Card 113`, p. 36), normalized `my.comics.org` to `www.comics.org` (`II 62`, p. 75), normalized all bare `goodreads.com` addresses to `www.goodreads.com`, and aligned *Haunted Horror: Banned Comics, Vol. 1* in *Prices at a glance* (p. 81).
+- Repackaged the ZIP archive with standard POSIX directory (`0755`) and file (`0644`) permissions in place of `0000` / `0600`.
+
+## Revision 18.0 · Selected edition - 2026-12-28
+
+The four filenames and directory are unchanged. The checksum distinguishes this 120-page edition from the 122-page original. All earlier entries below refer to their respective releases.
+
+### Changed
+
+- Reduced 323 entries to 278 and 296 title headings to 254. The 42 removed headings accounted for 45 entries across four parts. Two starting books also appeared as collector editions, and one Roman reading had its own hardcover entry.
+- Reorganized Part I into [three paths](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=5) and Part III into [29 readings](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=84). Kept the two-volume sequences together and numbered the companion story.
+- Replaced references to removed titles in the running text, illustrations, contents, reading lists, prices, chronology, credits, bookmarks and indexes. Earlier release notes retain their historical references.
+- Linked scores and independent reviews separately from edition and seller sources. See the [selection criteria](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=110). Scores are snapshots. Single-issue evidence and material from parts of larger sets are labeled.
+- Spread 72 horror hardcovers across 36 pages. The [price finder](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=81) shows both recorded sales of *The Crow*.
+- Rebuilt the [title index](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=113) and [creator index](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=117). Restored several contributor links previously shared by entries on one page.
+
+### Fixed
+
+- Corrected the numbering of *The Haunt of Fear*. The first three installments carried numbers 15–17 before the fourth appeared as issue 4. The five-book set contains 28 issues.
+- Distinguished the original DC issue of “August” from its later collection. Clarified the disputed year of the Graphitti edition of *The Crow*, the standard jacket pictured for *The Walking Dead* and the earlier title of *Tales from the Crypt*.
+- Updated the print title for *Black Magick*, the ISBN for *Hellraiser: Anthology*, edition links, text, cover captions and the portrait credit. The Creative Commons license text is unchanged.
+
+### Removed
+
+The cutoff was 3.50/5. The following historical records explain the exclusions. An opening collection is identified where its score informed a decision on a larger set. The last group had insufficient supporting recommendations. No low score was inferred from missing data.
+
+| Former entry | Title | Evidence at review |
+| --- | --- | --- |
+| Note 03 | Wolf Moon | [3.49/5](https://www.goodreads.com/en/book/show/25241733-wolf-moon) · 230 ratings |
+| Note 13 | Moonshine | [3.41/5](https://www.goodreads.com/book/show/32777861.Moonshine__Vol__1) · 1,981 ratings |
+| II 001 | Blackgas | [3.12/5](https://www.goodreads.com/book/show/2314879.Blackgas) · 685 ratings |
+| II 003 | Atmospherics | [3.03/5](https://www.goodreads.com/book/show/43721.Atmospherics) · 313 ratings |
+| II 004 | Caligula | [3.19/5](https://www.goodreads.com/book/show/13101133) · 257 ratings |
+| II 007 | The Disciples | [2.92/5](https://www.goodreads.com/en/book/show/29847020-the-disciples) · 64 ratings |
+| II 008 | Event Horizon: Dark Descent | [3.45/5](https://www.goodreads.com/book/show/243315169) · 289 ratings |
+| II 010 | Faust: Love of the Damned | Omnibus, [3.09/5](https://www.goodreads.com/en/book/show/203143752-faust) · 11 ratings |
+| II 011 | Ferals | [3.48/5](https://www.goodreads.com/book/show/13547345-ferals-volume-1) · 296 ratings |
+| II 014 | John Carpenter’s Asylum | Opening story, [3.21/5](https://www.goodreads.com/book/show/24807419-john-carpenter-s-asylum-city-of-angels-hearts-of-darknes) · 29 ratings |
+| II 018 | Neonomicon | [3.46/5](https://www.goodreads.com/book/show/41215228-neonomicon) · 7,271 ratings |
+| II 022 | The Squidder | [3.45/5](https://www.goodreads.com/book/show/23241667-the-squidder) · 383 ratings |
+| II 023 | Stitched | [3.32/5](https://www.goodreads.com/en/book/show/13494528-stitched-volume-1) · 299 ratings |
+| II 024 | Strange Kiss | [3.38/5](https://www.goodreads.com/en/book/show/43728.Strange_Kiss) · 382 ratings |
+| II 059 | The Furry Trap | [3.05/5](https://www.goodreads.com/book/show/14475342-the-furry-trap) · 410 ratings |
+| II 062 | House | [3.17/5](https://www.goodreads.com/book/show/1090885.House) · 565 ratings |
+| II 081 | EC Epitaphs from the Abyss | First collection, [3.37/5](https://www.goodreads.com/en/book/show/220160466-ec-epitaphs-from-the-abyss-vol-1) · 230 ratings |
+| III 01 | Conquest: Julius Caesar’s Gallic War | [3.21/5](https://www.goodreads.com/book/show/42758140-conquest) · 54 ratings |
+| III 02 | Dead Romans | [3.31/5](https://www.goodreads.com/book/show/125875491) · 116 ratings |
+| III 04 | The Last Battle | [3.00/5](https://www.goodreads.com/book/show/13503177-the-last-battle) · 61 ratings |
+| III 11 | The Aeneid: A Graphic Novel | [3.49/5](https://www.goodreads.com/book/show/35756049) · 131 ratings |
+| III 21 | Expedition: The Lion of Nubia | [3.46/5](https://www.goodreads.com/book/show/18040800) · 52 ratings |
+| III 23 | Maxentius: The Nika Revolt | [3.43/5](https://www.goodreads.com/en/book/show/51909309-maxentius-vol-1) · 37 ratings |
+| III 24 | Spartacus: The Life of a Roman Gladiator | [3.23/5](https://www.goodreads.com/book/show/2919271-spartacus) · 30 ratings |
+| III 30 | Britannia | [3.38/5](https://www.goodreads.com/book/show/36473458) · 817 ratings |
+| III 31 | Aquila | [3.46/5](https://www.goodreads.com/book/show/28582001-aquila) · 52 ratings |
+| III 39 | Expedition: The Niangara Rebellion | [3.15/5](https://www.goodreads.com/series/155980-l-exp-dition) · 41 ratings |
+| III 41 | Maxentius: The Augusta | [3.43/5](https://www.goodreads.com/book/show/31934512-l-augusta) · 21 ratings |
+| III 45 | The Wicked + The Divine: 455 AD | [3.48/5](https://www.goodreads.com/book/show/34518177-the-wicked-the-divine) · 437 ratings |
+| III 46 | Rome West | [3.11/5](https://www.goodreads.com/en/book/show/35585918-rome-west) · 157 ratings |
+| II 009 | The Fallen | Insufficient independent support |
+| II 021 | SINK: City of Killers | Insufficient independent support |
+| II 027 | Chaotica: Spellbound | Insufficient independent support |
+| II 035 | Hellwitch: The Forsaken | Small sample of 18 ratings without sufficient corroboration |
+| II 063 | Kokou | Insufficient independent support |
+| II 064 | Lime Dill Halloween | Insufficient independent support |
+| II 079 | Devil Tales | Insufficient independent support |
+| II 082 | Gore Shriek Delectus 2020 | Insufficient independent support |
+| III 05 | Caesar’s Conquests | Insufficient independent support |
+| III 16 | Falx | Insufficient independent support |
+| III 19 | Julius Caesar: The Graphic Novel | Insufficient independent support |
+| III 28 | Ben-Hur | Small sample of 13 ratings without sufficient corroboration |
+
+### Verification
+
+- Rendered all 120 pages. Checked PDF syntax, page geometry, internal destinations, bookmark targets, cover placement and ISBN check digits.
+- Checked the four archive members and the two published checksums. A web access failure does not establish a broken link. Some historical figures remain dependent on the cited survey.
+- The PDF retains structural tags, link descriptions and alternative text. The previous edition’s formal PDF/UA result does not carry over to this edition.
+
+## Revision 18.0-pre - 2026-12-22
 
 Every page, statement, link, and picture of Revision 17 was checked again, within the [limits](#verification-limits) listed at the end. All 323 entries keep their numbers.
 
 ### Added
 
-- Listed all 95 horror hardcovers in *Prices at a glance*, [p. 77](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=77). The earlier table showed 38.
+- Listed all 95 horror hardcovers in *Prices at a glance*, p. 77. The earlier table showed 38.
 - Printed the year for 110 editions, the page count for 95, and the ISBN for 26 that lacked them. For *John Carpenter’s Asylum*, *Lucio Fulci’s Zombie*, and *The Ogre Gods Saga* it is the year of the announcement.
-- Named colorists and translators in the reading notes where a source credits them, and more creators in 23 hardcover entries. The [index of creators](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=119) now covers all four parts and 485 contributors, up from 332.
-- Named the source of every cover picture on [p. 115](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=115).
+- Named colorists and translators in the reading notes where a source credits them, and more creators in 23 hardcover entries. The index of creators now covers all four parts and 485 contributors, up from 332.
+- Named the source of every cover picture on p. 115.
 - Added panels on Caesar’s siege lines at Alesia and the cavalry mask from Kalkriese, pp. 82 and 84.
 - Added the original prices of *Blackgas*, *From Hell*, *Neonomicon*, *Providence*, and *Wytches* beside the sellers’ figures, and the announced price of *Somna*.
 - Added later offers of 2026-12-22. Book Palace asked £75 for *The Trigan Empire*, £62 for the deluxe *Wulf the Briton*, and £125 for its leather edition. Ben Templesmith’s store listed signed copies of *The Squidder* at US$79 with a sketch and US$195 with painted art.
@@ -24,7 +126,7 @@ Every page, statement, link, and picture of Revision 17 was checked again, withi
 - Gave every edition line one order: publisher, binding and year, contents, page count, and ISBN.
 - Labeled prices as sale, asking price, list price, preorder, or pledge. These labels replace *Sale*, *Price*, *Ask*, *List*, and *Open*.
 - Gave every numbered hardcover an evidence grade, including *Blackgas*, *Conquest*, and *The Absolute Sandman*, which had none. Raised *The Fallen*, *By Chance or Providence*, *In the Dark*, *Salammbô*, and *Thermae Romae* from Medium to High.
-- Rewrote the key to Parts II and IV, [p. 45](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=45). *High* now also covers an edition identified by a creator, a distributor, an auction house, a specialist dealer, or a press report. A new row explains the condition grades that sellers use.
+- Rewrote the key to Parts II and IV, p. 45. *High* now also covers an edition identified by a creator, a distributor, an auction house, a specialist dealer, or a press report. A new row explains the condition grades that sellers use.
 - Read the prices of 2026-12-12 again on 2026-12-22. An amount that changed carries its date. A price that could not be read again stands as surveyed.
 - Named *Caligula*, *Neonomicon*, *Providence*, *The Eagles of Rome*, and *Murena* in the reader note, p. 3.
 - Shortened the README and moved its price guidance and some of its edition notes into the guide.
@@ -66,7 +168,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 
 - Rebuilt both indexes, aligned the contents, and standardized edition details, credits, prices, and evidence grades across 323 entries.
 - Revised the cover, reading paths, evidence key, indexes, and price comparisons on 32 pages without changing pagination.
-- Replaced the blank lines on p. 115 with [a worked auction example](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=112) for *The Crow*. It separates a US$100 bid from the US$15 premium already included in the reported result.
+- Replaced the blank lines on p. 115 with a worked auction example for *The Crow*. It separates a US$100 bid from the US$15 premium already included in the reported result.
 - Redirected 76 links to alternate sources, including all 11 Goodreads cover links. The *Devilman* card opens the publisher’s hardcover record.
 - Distinguished WorldCat searches from individual library records on pp. 3 and 107.
 - Clarified how buyer’s premiums, condition, and copy numbers affect auction comparisons.
@@ -76,7 +178,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 ### Fixed
 
 - ISBNs: noted that the catalog page for *The Beauty* lists the ebook number. Linked *American Vampire* to its [paperback record](https://catalog.wake.gov/Record/727249), ISBN 9781401229740. Restored seller-reported ISBN 9780985196233 for *By Chance or Providence*. Its grade remained Medium.
-- Titles and credits: noted catalog records that differ on the subtitle of *Sweet Tooth*, Vol. 1, and on the artist of the *Colder* omnibus, Juan Ferreyra. Restored six contributors to [*Creepshow*](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=28): Jorge Corona, DaNi, Fran Galán, Erica Henderson, Marianna Ignazzi, and Adriano Lucas. Clarified Liam Cobb’s cover credit for *Spread* and the spelling of Umezu in *Cat Eyed Boy*.
+- Titles and credits: noted catalog records that differ on the subtitle of *Sweet Tooth*, Vol. 1, and on the artist of the *Colder* omnibus, Juan Ferreyra. Restored six contributors to *Creepshow*: Jorge Corona, DaNi, Fran Galán, Erica Henderson, Marianna Ignazzi, and Adriano Lucas. Clarified Liam Cobb’s cover credit for *Spread* and the spelling of Umezu in *Cat Eyed Boy*.
 - Page counts: corrected *Another* to 738 pages in paperback, the publisher’s figure. Its figure for the ebook is 720. Specified 64 pages for *Alix: The Black Claw*, whose binding remained unconfirmed, and identified the conflicting counts for *Boudicca*.
 - Editions: distinguished the 48-page *Strange Kiss* scriptbook from the 72-page collection and recorded its two cover prices. Separated the 352-page deluxe *Wulf the Briton* from the 376-page leather edition, and their print runs. Told the Reskinned hardcover of *The Last Zombie* apart from the signed paperback.
 - Editions: linked the issue list for *SINK* volume 3 to its campaign and the *Harrow County* cover to the hardcover record. Identified the 2025 imprint of *A Guest in the House*, the Johnny Craig reprint in *Shiver SuspenStories*, the later paperback covers in Part IV, and the edition of *The Cartoon History of the Universe II*. Told the source of the *Goon* cover apart from the edition its link opens.
@@ -254,10 +356,12 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 
 ## PDF checksums
 
-Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checksum. Use the [verification instructions](README.md#verification) for Revision 18.
+Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checksum. Use the [verification instructions](README.md#verification) for the selected edition of Revision 18.
 
 | Revision and copy | File name | Bytes | SHA-256 |
 | --- | --- | --- | --- |
+| 18.1 · 2026-12-28 audited 130-page print-ready edition | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 23,975,942 | `f30597178c53c7276c830214da83eba7efa45f04b53cfede0242a5097d102b3d` |
+| 18 · 2026-12-28 selected edition | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 20,449,151 | `2267d0772f05cae09e8c0f71585df655843e61cf0501c6b4563ad9db32462c65` |
 | 18 · 2026-12-22 | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 24,808,798 | `61476c06513a4b6856f1c0b165660000fb35ba97eaa60af4f49a93b848e79478` |
 | 17 · 2026-12-17 reading order and links | `Reading_and_Collecting_Horror_and_Rome_Rev17.pdf` | 24,127,585 | `c7d324f1cf118237af04a5e39de138191923d0258247c2bebe4ef9b48b5e8647` |
 | 17 · 2026-12-16 reference proof | `Reading_and_Collecting_Horror_and_Rome_Rev17.pdf` | 24,127,492 | `ea65e02bbf9a65fbbc8409dbc55d406984212bfaa7bc02120eb3f3abd5cce63c` |
@@ -275,6 +379,8 @@ Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checks
 | 12 | `Reading_and_Collecting_Horror_and_Rome.pdf` | — | `e2041eac7373a5aaa61f42b0a020285af79977a450b50c1c708e396c2c1ab07f` |
 
 ## Verification limits
+
+The following notes describe the 22 December release and earlier editions. For the selected edition, some external pages could not be read, including sign-in-only sales data. Scores may have changed since indexing. PDF/UA conformance has not been established for the selected edition.
 
 - Some sites refuse automated reading. On 2026-12-22, 133 of the 684 addresses in Revision 18 could not be read by the link check. A refusal does not mean that a page is gone. Most of their editions were confirmed from other records. Some prices, condition notes, and copy numbers appear only on a page that could not be read, and those stand as printed in Revision 17. On 2026-12-16, 146 of 614 addresses could not be read at the first attempt.
 - No reliable page count was found for 28 horror hardcovers and five books in the reading parts, and no ISBN could be tied to the exact edition of 38. Those edition lines omit them. No year could be confirmed for *Hellwitch: The Forsaken*.
