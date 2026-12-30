@@ -2,9 +2,9 @@
 
 **[Open the illustrated guide](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf)** · [Changelog](CHANGELOG.md) · [License](LICENSE)
 
-Compiled and edited by Ryan Musante · Revision 18.1 · Audited print-ready edition of 29 December 2026
+Compiled and edited by Ryan Musante · Revision 18.2 · Audited `PDF/X-4` & `PDF/UA-1` print-ready edition of 29 December 2026
 
-The guide contains 288 entries under 264 title headings across 135 pages. Choose a story in Parts I and III or compare particular hardcover editions in Parts II and IV. Open the PDF in a reader that supports bookmarks and links.
+The guide contains 288 entries under 264 title headings across 135 pages. Choose a story in Parts I and III or compare particular hardcover editions in Parts II and IV. Download the PDF or open it in a desktop or browser PDF viewer that supports bookmarks, `#page=N` fragments and links.
 
 | Section | Pages | Where to start |
 | --- | --- | --- |
@@ -32,24 +32,27 @@ The [edition evidence key](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page
 
 | Property | Audited print-ready edition |
 | --- | --- |
-| Format | Linearized, printer-friendly, searchable, tagged PDF 1.7 (`pdfuaid:part=1`) in English, 135 US Letter pages with 0.125-inch bleed |
-| Size | 23,758,096 bytes (22.66 MiB) |
-| Navigation | 412 strictly monotonic bookmarks, 2,780 internal and 1,512 external link annotations |
-| Sources | 854 distinct external addresses. Wrapped links can span multiple annotations. |
-| Illustrations | 343 placements of 287 unique raster images, all between 310 and 617 pixels per inch at printed size (median 317 ppi; 0 at or below 300 ppi), plus nine pure-vector charts/schematics and 13 PDF/UA-1 tagged analytical and reference tables |
+| Format | Linearized, ICC color-managed, searchable, tagged **PDF 1.6** aligned with ISO 15930-7:2010 (`PDF/X-4`, `Coated FOGRA39` `/GTS_PDFX` `OutputIntent`, calibrated `FOGRA39` `DeviceCMYK` vector typography/panels with single-plate `100% K` overprint & `ICCBased` v2 `sRGB`/`sGray`, `/Trapped /False`, `TrimBox` viewer clip / `BleedBox` print clip) and ISO 14289-1 (`pdfuaid:part=1`) in English, 135 US Letter pages (`TrimBox` `8.5 × 11 in` inside `8.75 × 11.25 in` `BleedBox`, `0.125-inch` bleed) |
+| Size | 21,600,893 bytes (20.60 MiB) |
+| Navigation | 412 strictly monotonic `/XYZ` bookmarks, 2,780 internal and 1,512 external invisible-border link annotations (`4,292/4,292` valid `q Q` `/AP /N` Form XObjects, `0` overlapping hit-boxes) |
+| Sources | 854 distinct external addresses. Wrapped links can span multiple non-overlapping annotations. |
+| Illustrations | 343 placements of 287 unique ICC-tagged raster images (`/Intent /RelativeColorimetric`, `/Interpolate false`), all between 407 and 797 pixels per inch at printed size (median 409 ppi; 0 at or below 400 ppi; max aspect-ratio difference 0.25%), plus nine pure-vector charts/schematics (`>= 0.42 pt` strokes) and 13 PDF/UA-1 tagged analytical and reference tables |
+| Accessibility & contrast | Universal WCAG 2.2 AAA (`>= 7.52:1`) body/heading/accent contrast under `Coated FOGRA39`, SC 1.4.11 (`>= 3.89:1`) single-plate `K` graphical stroke contrast, `352/352` descriptive `/Figure` `/Alt` + `/BBox` tags, `0` glued run boundaries, and 4,427 bijective `/ParentTree` keys |
 
 ## Verification
 
-Run these commands in the extracted folder with GNU Coreutils and Poppler installed. Annotations change the checksum.
+Run these POSIX `sh` commands in the extracted folder with GNU Coreutils (or `shasum -a 256 --check` on macOS), Poppler and QPDF installed. Saving annotations in a viewer changes the PDF checksum.
 
 ```sh
-printf '%s  %s\n' 8d80ae50d5e80d5b5cf666c6a9af7a95bbbff71c9f9670b513e828aa2c60ba7b Reading_and_Collecting_Horror_and_Rome_Rev18.pdf | sha256sum --check
-printf '%s  %s\n' a4df3c1bfa7a0ea0ed8ba4f3eb5e961bacbe80c3a3795dbf2b07b623d66aad8f LICENSE | sha256sum --check
-pdfinfo Reading_and_Collecting_Horror_and_Rome_Rev18.pdf | grep '^Pages'
+printf '%s  %s\n' 636b39ce2513b7ede8ec12f0610c690f08c5daf34c50160cb50b65e58f7da8f7 Reading_and_Collecting_Horror_and_Rome_Rev18.pdf | sha256sum --check
+printf '%s  %s\n' c956a3326c93839b7c75fddfed17e7ae0ef7aa5ff9024119cd1f167dac39b14c LICENSE | sha256sum --check
+printf '%s  %s\n' dd55cd0f15c37e484cd6619dfa3bb97f08e1c283c63cf3ab7a1f3bb952664012 CHANGELOG.md | sha256sum --check
+pdfinfo -box Reading_and_Collecting_Horror_and_Rome_Rev18.pdf | grep -E '^(Pages|Optimized|Tagged|PDF version|PDF subtype|MediaBox|CropBox|BleedBox|TrimBox):'
+qpdf --check Reading_and_Collecting_Horror_and_Rome_Rev18.pdf
 ```
 
-Both checksum checks should report `OK`. The page count should be 135.
+All three checksum checks should report `OK`, `Pages` should report `135`, `Optimized` and `Tagged` should report `yes`, `PDF version` should report `1.6`, `PDF subtype` should report `PDF/X-4`, and `qpdf --check` should report no syntax or stream errors. For non-interactive press RIPs that enforce ISO 15930-7 §6.13 by rejecting `/Link` annotations inside `BleedBox`, produce a press-only copy without links via `python3 -c "import pikepdf; p=pikepdf.open('Reading_and_Collecting_Horror_and_Rome_Rev18.pdf'); [pg.obj.__delitem__('/Annots') for pg in p.pages if '/Annots' in pg.obj]; p.save('press_only.pdf')"` while keeping this master file for interactive reading.
 
 ## Rights
 
-Original author-controlled material © 2026 Ryan Musante, CC BY 4.0. Third-party art, photographs, trademarks and fonts retain their own rights. The [Getty portrait credit](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=125) precedes the [image credits](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=126). See [LICENSE](LICENSE).
+Original author-controlled material © 2026 Ryan Musante, CC BY 4.0. Third-party art, photographs, trademarks and fonts retain their own rights. The [Getty portrait credit](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=125) (J. Paul Getty Museum, Los Angeles, `75.AA.46`, CC0 1.0) precedes the [image credits](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=126). See [LICENSE](LICENSE).

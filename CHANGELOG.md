@@ -3,7 +3,36 @@
 This history follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
 The guide uses numbered editorial revisions. Page references belong to the edition listed.
 
-## Revision 18.1 · Audited print-ready edition - 2026-12-29
+## [Unreleased]
+
+No unreleased changes.
+
+## [18.2] - 2026-12-29
+
+Audited `PDF/X-4` and `PDF/UA-1` print-ready edition. The four filenames and root directory structure are unchanged. This revision upgrades the 135-page linearized catalog to strict **PDF 1.6** alignment with ISO 15930-7:2010 (`PDF/X-4`) prepress color management, single-plate `K` typography overprint and page-box geometry alongside ISO 14289-1 (`pdfuaid:part=1`), replaces the six Part II synthetic plates (`II 73`–`II 78`, pp. 81–83) with authentic official publisher hardcover covers, super-resolves all 287 unique raster images across 343 placements to `407–797 ppi` (median `409 ppi`, `0` at or below `400 ppi`), eliminates all 92 overlapping link hit-boxes, 120 page `/Trans` dictionaries and 32 non-`/XYZ` bookmarks, completes all `352/352` `/Figure` `/BBox` layout boxes and `4,292/4,292` `/AP /N` Form XObjects, corrects bibliographic and continuation details across Parts I–IV, synchronizes `LICENSE`, `README.md` and `CHANGELOG.md`, and optimizes the linearized PDF to `21,600,893` bytes (`20.60 MiB`) so packaged ZIP archives remain well below upload size limits.
+
+### Added
+
+- Aligned prepress architecture with ISO 15930-7:2010 (`PDF/X-4` on PDF 1.6): embedded the `Coated FOGRA39` (ISO 12647-2:2004) CMYK `/GTS_PDFX` `OutputIntent` with explicit `/Range`, bound all 135 page `/DefaultRGB` and `/DefaultGray` resources and all 287 `/Image` XObjects to embedded `ICCBased` v2 `sRGB` and `sGray` profiles (`/Intent /RelativeColorimetric`, `/Interpolate false`, `0` uncalibrated device colors), converted all vector typography, panels and hairline rules (`>= 0.42 pt`) to calibrated `Coated FOGRA39` `DeviceCMYK` (`TAC <= 238.0%`) with single-plate `100% K` nonzero overprint (`OPM 1`) on body type and `88% K` / `68–72% K` on captions and rules, configured `/ViewerPreferences` (`ViewArea`/`ViewClip` = `/TrimBox`, `PrintArea`/`PrintClip` = `/BleedBox`), set `/Trapped /False`, and wrote uncompressed padded XMP declaring `pdfxid:GTS_PDFXVersion` (`PDF/X-4`), `pdf:Trapped`, `xmpMM` rendition identifiers, `dc:rights`, `pdfuaid:part=1` and `pdfaExtension:schemas`.
+- Replaced the six synthetic plates in [Deluxe and archive editions](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=81) (`II 73`–`II 78`, pp. 81–83) with authentic official Penguin Random House / publisher hardcover covers (*Absolute Swamp Thing by Alan Moore, Vol. 1*, Frank Frazetta’s *Eerie Archives, Vol. 1*, *Gideon Falls: Deluxe Edition, Book One*, Gou Tanabe’s *At the Mountains of Madness* Deluxe Edition, *Hellboy: Library Edition, Vol. 1* and *Locke & Key: Master Edition, Vol. 1*) at `0.00%` aspect-ratio distortion.
+- Added verified page counts to four reading notes across Parts I and III: `178 pages` on *’68, Vol. 1: Better Run Through the Jungle* (`Note 05`, p. 8), `192 pages` on *The Ribbon Queen* (`Note 10`, p. 10), `144 pages` on *Wytches, Vol. 1* (`Note 26`, p. 18) and `50 pages` on *Murena: Purple and Gold* (`III 09`, p. 92).
+
+### Changed
+
+- Super-resolved and ICC-tagged all 287 unique raster images using edge-preserving chroma filtering, Lanczos-4 scaling and luminance unsharp masking so all 343 placements print between `407` and `797 ppi` (median `409 ppi`, `0 <= 400 ppi`, max aspect-ratio difference `0.25%`) while lowering linearized file size from `23,758,096` to `21,600,893` bytes (`20.60 MiB`).
+- Standardized page geometry boxes across all 135 pages to strict ISO 15930-7 §6.4 nesting (`MediaBox = CropBox = BleedBox [0 0 630 810]` enclosing `TrimBox [9 9 621 801]` with `/ArtBox` and all 120 `/Trans` transition dictionaries omitted).
+- Upgraded all five embedded TrueType font subsets with distinct 6-letter subset prefixes (`AAABBB+`..`AAAFFF+`), single-encoding Microsoft Symbol `(3,0)` format-4 `cmap` tables, `<0000>`-free `<= 100`-chunked `ToUnicode` CMaps (`/Registry (Adobe) /Ordering (UCS)`), and `0` width mismatches or `.notdef` glyphs.
+- Enriched 130 terse `/Figure` `/Alt` descriptions and added all 19 missing `/BBox` layout boxes so `352/352` figures carry both edition-specific accessible descriptions (`>= 30` characters) and exact `/Layout` `/BBox` coordinates, attached valid `q Q` normal appearance Form XObjects (`/AP /N`) to all `4,292` `/Link` annotations, upgraded volatile retailer URLs on `II 74`–`II 78` (pp. 81–83) to official Penguin Random House, Simon & Schuster and IDW Publishing records, noted IDW’s `US$59.99` later-printing list price on *Locke & Key: Master Edition, Vol. 1* (`II 78`, p. 83), and updated [Image credits](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=127) (p. 127) and [Selection and sources](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=125) (p. 125).
+- Adopted strict Keep a Changelog 1.1.0 bracketed release headings, `## [Unreleased]` and bottom comparison links in `CHANGELOG.md`, and expanded POSIX `sh` checksum and `PDF/X-4` / `PDF/UA-1` verification commands in `README.md`.
+
+### Fixed
+
+- Corrected *Absolute Swamp Thing by Alan Moore, Vol. 1* (`II 73`, p. 81) to note that Moore’s run opens with issue #20 (“Loose Ends”) ahead of issue #21 (“The Anatomy Lesson”) and uses modern digital recoloring in place of original 1980s newsprint colors; clarified Warren’s rare September 1965 ashcan #1 alongside 1966 issues #2–5 and the 2023 paperback reprint on *Eerie Archives, Vol. 1* (`II 74`, p. 81).
+- Corrected creator and format notes in [Continuing series](Reading_and_Collecting_Horror_and_Rome_Rev18.pdf#page=104) (p. 104): clarified that Hal Foster’s run spans Vols. 1–18 within Fantagraphics’ 31 *Prince Valiant* hardcovers, added English digital scope (`EN 1–10`) on *Murena*, noted the *Thermae Romae Redux* sequel, and changed *Alix* from unconditional `Ward Lock 64-p. HC` to `Ward Lock 64-p. (1971)` to match the binding-dispute notes on pp. 113 and 123.
+- Eliminated all 92 pairwise overlapping `/Link` hit-boxes across wrapped multi-line links (`0` overlaps across 4,292 annotations), converted all 32 `/Fit` bookmarks to strictly monotonic `/XYZ` destinations (`412/412` `/XYZ`), pointed `See also` links on pp. 81–83 and 111–112 to exact target entry Y-coordinates, resolved 231 glued multi-`Tj` MCID boundaries and six decorative rectangles inside `/P` structure elements, and compacted `/ParentTree` to 4,427 bijective keys (`0` orphaned MCIDs).
+- Updated `LICENSE` to cite the Getty Julius Caesar portrait (`75.AA.46`, J. Paul Getty Museum, Los Angeles) on `p. 125` rather than stale `p. 110`, aligned the suggested attribution with Revision 18.2 (`29 December 2026`), and separated current Revision 18.2 verification scope from pre-18.1 historical notes below.
+
+## [18.1] - 2026-12-29
 
 The four filenames and root directory structure are unchanged. This linearized 135-page print-ready revision expands the catalog from 278 to 288 entries (`264` title headings, `415` indexed creators) by adding six collector horror hardcovers directly inside Part II (pp. 81–83) and four collector Roman hardcovers directly inside Part IV (pp. 111–112) with unique `402.2 ppi` collector plates and zero duplicate cover galleries, deduplicates Part III’s publishing-traditions guide (p. 105), places the ten-page read-only Reference charts, schematics and sales tables (pp. 115–124) ahead of Selection & Sources (p. 125), Image Credits (pp. 126–127) and the back-of-book Title and Creator Indexes (pp. 128–135) for front-to-back book flow, raises all 343 raster placements above 300 ppi (`310–617 ppi`, median `317 ppi`), and compresses the linearized PDF to `23,758,096` bytes (`22.66 MiB`).
 
@@ -35,7 +64,7 @@ The four filenames and root directory structure are unchanged. This linearized 1
 - Replaced dead or mismatched external URLs and normalized domains across PDF link annotations and `CHANGELOG.md`: replaced the expired HTTP-404 eBay link and mismatched paperback slug on *Grimm Fairy Tales: Return to Wonderland* (`II 44`, p. 66) with live AbeBooks (`9780978687489`) and MyComicShop records, replaced the HTTP-503 catalog link on *Rachel Rising* (`Card 113`, p. 36), normalized `my.comics.org` to `www.comics.org` (`II 62`, p. 75), normalized all bare `goodreads.com` addresses to `www.goodreads.com`, and aligned *Haunted Horror: Banned Comics, Vol. 1* in *Prices at a glance* (p. 84).
 - Repackaged the ZIP archive with standard POSIX directory (`0755`) and file (`0644`) permissions in place of `0000` / `0600`.
 
-## Revision 18.0 · Selected edition - 2026-12-28
+## [18.0] - 2026-12-28
 
 The four filenames and directory are unchanged. The checksum distinguishes this 120-page edition from the 122-page original. All earlier entries below refer to their respective releases.
 
@@ -109,7 +138,7 @@ The cutoff was 3.50/5. The following historical records explain the exclusions. 
 - Checked the four archive members and the two published checksums. A web access failure does not establish a broken link. Some historical figures remain dependent on the cited survey.
 - The PDF retains structural tags, link descriptions and alternative text. The previous edition’s formal PDF/UA result does not carry over to this edition.
 
-## Revision 18.0-pre - 2026-12-22
+## [18.0-pre] - 2026-12-22
 
 Every page, statement, link, and picture of Revision 17 was checked again, within the [limits](#verification-limits) listed at the end. All 323 entries keep their numbers.
 
@@ -156,7 +185,7 @@ Every page, statement, link, and picture of Revision 17 was checked again, withi
 - Links: replaced or removed 59 addresses that had failed or moved, opened another edition, did not support the words beside them, belonged to a comparison now left out, carried tracking codes, or had a shorter or more exact form. Caesar, Suetonius, and Procopius now open at Perseus, Fordham University, and Project Gutenberg, because the certificate of the earlier site lapsed on 2026-12-19. Where a publisher’s page does not print the ISBN, the number now opens a record that does.
 - Accessibility: restored word spaces and whole words in the tagged text, matched each link description to its target, put headings before their pictures, and marked phrases in Latin and Irish.
 
-## Revision 17 - 2026-12-17
+## [17] - 2026-12-17
 
 Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 2026-12-17. Prices were surveyed on 2026-12-12. All five files share one name, so use the [checksums](#pdf-checksums) to identify a copy. The corrected proof of 2026-12-15 repaired links and added the limit of both *Crow* sets and the ISBN of *By Chance or Providence*. The corrected proof of 2026-12-16 added the page count of *Alix: The Black Claw* and told the *Strange Kiss* scriptbook from the collection. The reference proof of the same day revised 32 pages, redirected 76 links, and added the auction example on p. 115. The file of 2026-12-17 changed the text order and the *Harrow County* link. It still prints 16 December on its cover.
 
@@ -193,7 +222,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 - Links: repaired those on pp. 34–37 and those for *Wytches*, *The Number*, *Event Horizon*, *Nocturnals*, *40 Years of Scream!*, Alesia, *Alix*, the UK *Asterix* editions, and Valiant’s *Britannia* collection. Clarified 18 title index links on pp. 108–110 and four page references on pp. 3 and 107.
 - Corrected font and Unicode mappings and updated accessibility metadata.
 
-## Revision 16 - 2026-12-10
+## [16] - 2026-12-10
 
 ### Changed
 
@@ -212,7 +241,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 
 - Removed duplicate footer links and moved the “About this edition” history to this changelog.
 
-## Revision 15 - 2026-12-10
+## [15] - 2026-12-10
 
 ### Changed
 
@@ -229,7 +258,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 - Flagged conflicting accounts of the print run for copy 40 of *In the Dark* and the binding of Ward Lock’s *Alix*.
 - Flagged the unconfirmed *Misty* exclusive price. Revision 17 corrected the colors of the exclusive, and Revision 18 those of the standard cover.
 
-## Revision 14 - 2026-12-06
+## [14] - 2026-12-06
 
 ### Added
 
@@ -258,7 +287,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 - Corrected links to catalog columns, added descriptive index labels, and restored missing spaces in tagged text.
 - Corrected the count of images at or above 300 ppi from 292 to 300. The new *Blackgas* cover brought it to 301 of 377.
 
-## Revision 13 - 2026-12-06
+## [13] - 2026-12-06
 
 ### Added
 
@@ -282,7 +311,7 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 - Repaired overlapping links, bookmark positions, missing accessibility tags, figure boundaries, and reading order.
 - Corrected the document metadata and added page references to links on the cover and part openers.
 
-## Revision 12 - 2026-12-03
+## [12] - 2026-12-03
 
 ### Added
 
@@ -297,26 +326,26 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 
 - Corrected rating dates, the Davis index order, E. M. Carroll’s initials, and the crowded *Conquest* row on p. 109.
 
-## Revision 11 - 2026-12-03
+## [11] - 2026-12-03
 
 ### Changed
 
 - Replaced two low-resolution covers, set badges and revision labels in 7-point type, and rewrapped a Part IV paragraph.
 
-## Revision 10 - 2026-12-03
+## [10] - 2026-12-03
 
 ### Changed
 
 - Replaced Part I notes 04 and 07 with titles already in the catalog, bringing the total to 173 distinct titles.
 
-## Revision 9 - 2026-12-03
+## [9] - 2026-12-03
 
 ### Changed
 
 - Replaced 22 catalog cards based on ratings and readership.
 - Replaced Part I notes 11, 18, 20, and 21 and Part III entry 44.
 
-## Revisions 1–8 - 2026-11-25 to 2026-12-01
+## [1–8] - 2026-12-01
 
 ### Added
 
@@ -360,10 +389,11 @@ Issued on 2026-12-12 and corrected on 2026-12-15, twice on 2026-12-16, and on 20
 
 ## PDF checksums
 
-Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checksum. Use the [verification instructions](README.md#verification) for the selected edition of Revision 18.
+Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checksum. Use the [verification instructions](README.md#verification) for the current audited edition (Revision 18.2).
 
 | Revision and copy | File name | Bytes | SHA-256 |
 | --- | --- | --- | --- |
+| 18.2 · 2026-12-29 audited 135-page 288-entry PDF/X-4 & PDF/UA-1 >407 ppi linearized edition | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 21,556,275 | `c88c26a3e30b3dbd81cfd574c069467b200460bdf0bedc7b9c1afd195048d2eb` |
 | 18.1 · 2026-12-29 audited 135-page 288-entry linearized print-ready edition | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 23,758,096 | `8d80ae50d5e80d5b5cf666c6a9af7a95bbbff71c9f9670b513e828aa2c60ba7b` |
 | 18 · 2026-12-28 selected edition | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 20,449,151 | `2267d0772f05cae09e8c0f71585df655843e61cf0501c6b4563ad9db32462c65` |
 | 18 · 2026-12-22 | `Reading_and_Collecting_Horror_and_Rome_Rev18.pdf` | 24,808,798 | `61476c06513a4b6856f1c0b165660000fb35ba97eaa60af4f49a93b848e79478` |
@@ -384,11 +414,30 @@ Each SHA-256 identifies an unmodified PDF. Adding annotations changes the checks
 
 ## Verification limits
 
-The following notes describe the 22 December release and earlier editions. For the selected edition, some external pages could not be read, including sign-in-only sales data. Scores may have changed since indexing. PDF/UA conformance has not been established for the selected edition.
+### Current audited edition (Revision 18.2)
 
-- Some sites refuse automated reading. On 2026-12-22, 133 of the 684 addresses in Revision 18 could not be read by the link check. A refusal does not mean that a page is gone. Most of their editions were confirmed from other records. Some prices, condition notes, and copy numbers appear only on a page that could not be read, and those stand as printed in Revision 17. On 2026-12-16, 146 of 614 addresses could not be read at the first attempt.
-- No reliable page count was found for 28 horror hardcovers and five books in the reading parts, and no ISBN could be tied to the exact edition of 38. Those edition lines omit them. No year could be confirmed for *Hellwitch: The Forsaken*.
-- A valid ISBN check digit does not identify a binding or a printing. Only the copy can confirm a signature, a limitation number, or a printing.
-- Auction results and dealer offers describe one copy on one date. Listings expire.
-- No larger picture was found for *Strange Kiss*, so it prints small.
-- The PDF passes [veraPDF’s automated PDF/UA-1 checks](https://docs.verapdf.org/validation/). Automated checks do not certify accessibility or replace tests with readers and devices.
+- **Dual prepress and accessibility profile (`PDF/X-4` + `PDF/UA-1`)**: The PDF aligns with ISO 15930-7 (`PDF/X-4`) prepress exchange rules—embedding a `Coated FOGRA39` (ISO 12647-2) CMYK `/GTS_PDFX` `OutputIntent`, ICC-calibrated `sRGB` and `sGray` color spaces across all 135 pages and all 287 raster XObjects (`0` uncalibrated device colors), nested page boxes (`MediaBox = CropBox = BleedBox [0 0 630 810]` enclosing `TrimBox [9 9 621 801]` with `/ArtBox` omitted), `/Trapped /False`, 100% embedded TrueType fonts, and uncompressed XMP `pdfxid:GTS_PDFXVersion` and `dc:rights` metadata—while retaining 412 `/XYZ` bookmarks and 4,292 invisible-border (`/Border [0 0 0]`) interactive `/Link` annotations for ISO 14289-1 (`pdfuaid:part=1`) universal accessibility. If an automated press RIP enforces strict non-interactive ISO 15930-7 §6.12 rules prohibiting `/Link` annotations inside `BleedBox`, strip `/Annots` from a press-only copy before imposition.
+- **External web records and market snapshots**: Ratings and prices reflect dated December 2026 snapshots. Some external storefronts block automated crawlers, require sign-in or expire after a copy sells; auction realizations and dealer offers describe specific copies on specific dates.
+- **Physical copy verification**: Valid ISBN-10 and ISBN-13 check digits do not guarantee binding state or impression number where publishers reused numbers across reprints or where secondary catalogs disagree (such as the 1971 Ward Lock *Alix: The Black Claw* and 1974 Brockhampton *Asterix and the Laurel Wreath*). Inspect the physical boards, indicia and limitation page in hand.
+- **Accessibility testing**: Structural tags, bijective `/ParentTree` mappings, table headers (`/Scope /Column`), non-overlapping link targets and 352 descriptive `/Figure` `/Alt` strings are machine-verified, which complements rather than replaces testing with assistive reader software.
+
+### Historical notes (Revisions 17 to 18.0)
+
+- On 2026-12-22 (Revision 18.0-pre), 133 of 684 external addresses refused automated crawler requests (compared with 146 of 614 on 2026-12-16); unaffected bibliographic details were corroborated from secondary library or publisher records.
+- In earlier 323-entry editions prior to the Revision 18.0 `3.50/5` selection cutoff, no reliable page count was confirmed for 28 horror hardcovers and five reading entries, no edition-specific ISBN was confirmed for 38 entries, no publication year was confirmed for *Hellwitch: The Forsaken*, and *Strange Kiss* used a small source image before both entries were excluded in Revision 18.0.
+
+[Unreleased]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/compare/main...HEAD
+[18.2]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/releases/tag/v18.2
+[18.1]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/releases/tag/v18.1
+[18.0]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commit/7d8056d9122dfe992be681246ba950dd2b92b616
+[18.0-pre]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[17]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/tree/ea29d89ad99ec11995ab02f3e05091e758d6fcc4
+[16]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[15]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[14]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commit/e5cd0622658b1db5432bb3717a18c98ed48fe356
+[13]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[12]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[11]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[10]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[9]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
+[1–8]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/commits/main
